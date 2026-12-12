@@ -6,6 +6,10 @@ uses a 260,032-parameter Stories260K checkpoint. Tools are six local digit-arith
 functions. The runtime supplies the plan cursor and explicit error observations;
 this is not a general-purpose autonomous agent.
 
+## v0.10 experimental query-axis SIMD backend
+
+[Transposed shared-prefix attention](transposed_prefix_v10.py) maps independent queries to SIMD lanes while retaining each query's ordered FP32 reduction and private causal history. In a fresh paired CPU comparison against v0.9 strict_gate, prefix384/batch32 prefill achieved 2.550x median paired speedup, with all 2,328 historical traces and five 1,024-task stress configurations matching. Long-prefix batch-1 decode can regress, so v0.9 remains available; no default backend change. See [results, reproduction and limitations](V10_RESULTS.md), [all timing pairs](v10_timings.csv), and [benchmark](benchmark_transposed_v10.py).
+
 ## v0.9 experimental SIMD backend
 
 [SIMD implementation](fused_prefix_v09.py) adds vector Softmax exponentials, optional SwiGLU vectorization and order-preserving variants without changing the model or agent loop. On this Intel CPU, the conservative `strict_gate` variant achieved 1.445x paired speedup on prefix384/batch32 prefill vs v0.8; `vector` reached 1.792x with larger numerical differences. The initially faster `vector_gate` variant failed one tolerance check and is retained only as an ablation. All five modes matched 2,328 historical traces. See [results and limitations](V09_RESULTS.md), [benchmark](benchmark_fused_v09.py), and [new-seed ragged verification](verify_fused_v09.py). No default backend change.
