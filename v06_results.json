@@ -1,0 +1,978 @@
+{
+  "checkpoint_sha256": "9d8c7790b20d08e24aa59389987bae03b5578dddeaea6fc8ef6bd57b0cd265ae",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "torch": "2.10.0+cpu",
+  "python": "3.13.5",
+  "threads": 1,
+  "dtype": "FP32",
+  "clock": "not fixed or measured",
+  "trials": 3,
+  "equivalence": {
+    "boundary": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 9,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 7,
+        "attempts": 64,
+        "released": 64,
+        "requests": 128,
+        "forward_batches": 7,
+        "forward_tokens": 744,
+        "forced_eos": 74,
+        "unused_last_token": 74,
+        "computed_frames": 74,
+        "coalesced": 13,
+        "cache_hits": 41,
+        "ticks": 9,
+        "cache_entries": 74,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "25e81144ecb242d2e517a3b8da41ed40fd24764d8a7273903d32e5621aff0021"
+    },
+    "retry_once": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 48,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 46,
+        "attempts": 370,
+        "released": 64,
+        "requests": 434,
+        "forward_batches": 100,
+        "forward_tokens": 2907,
+        "padded_tokens": 844,
+        "forced_eos": 359,
+        "unused_last_token": 359,
+        "computed_frames": 359,
+        "cache_hits": 73,
+        "coalesced": 2,
+        "ticks": 48,
+        "cache_entries": 359,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "1295b771ef466d60a284c10766d5ee7267470c19ba22ec753f85341e484370b8"
+    },
+    "retry_twice": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 49,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 47,
+        "attempts": 428,
+        "released": 64,
+        "requests": 492,
+        "coalesced": 2,
+        "forward_batches": 91,
+        "forward_tokens": 2922,
+        "padded_tokens": 836,
+        "forced_eos": 360,
+        "unused_last_token": 360,
+        "computed_frames": 360,
+        "cache_hits": 130,
+        "ticks": 49,
+        "cache_entries": 360,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "cc9756e78213119860d8bd38ee50b1c75a62333aaba606c0da015777c79fbe04"
+    },
+    "permanent": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 43,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 38,
+        "attempts": 190,
+        "released": 64,
+        "requests": 254,
+        "coalesced": 1,
+        "forward_batches": 54,
+        "forward_tokens": 1983,
+        "padded_tokens": 596,
+        "forced_eos": 249,
+        "unused_last_token": 249,
+        "computed_frames": 249,
+        "cache_hits": 4,
+        "ticks": 43,
+        "cache_entries": 249,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "c6eb86643ef4bbe4f3ee0ae90eef5c20b7e674141918f50a51b9c8702b039188"
+    },
+    "budget": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 49,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 46,
+        "attempts": 334,
+        "released": 64,
+        "requests": 398,
+        "coalesced": 4,
+        "forward_batches": 54,
+        "forward_tokens": 2082,
+        "padded_tokens": 608,
+        "forced_eos": 258,
+        "unused_last_token": 258,
+        "computed_frames": 258,
+        "cache_hits": 136,
+        "ticks": 49,
+        "cache_entries": 258,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "5209729f9939c81a35f34417cd5949547f6ffb9d5be9589761cccd18348c92f6"
+    },
+    "counterfactual": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 44,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 40,
+        "attempts": 345,
+        "released": 64,
+        "requests": 409,
+        "coalesced": 5,
+        "forward_batches": 54,
+        "forward_tokens": 2851,
+        "padded_tokens": 692,
+        "forced_eos": 323,
+        "unused_last_token": 323,
+        "computed_frames": 323,
+        "cache_hits": 81,
+        "ticks": 44,
+        "cache_entries": 323,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "e97a7865da3ec4d0b4828fb041331dee9fe8d60ea8afe2d0e8dba29295432634"
+    },
+    "dynamic512": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "ticks": 51,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 46,
+        "attempts": 281,
+        "released": 64,
+        "requests": 345,
+        "forward_batches": 93,
+        "forward_tokens": 2404,
+        "padded_tokens": 604,
+        "forced_eos": 284,
+        "unused_last_token": 284,
+        "computed_frames": 284,
+        "cache_hits": 59,
+        "coalesced": 2,
+        "ticks": 51,
+        "cache_entries": 284,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "bd109ff584018662c0323e495a625010766cf7abaa5ddec2ddf4ef1d91a70e2d"
+    },
+    "long32": {
+      "tasks": 8,
+      "identical": 8,
+      "exact_oracle": 8,
+      "ticks": 164,
+      "metrics": {
+        "admitted": 8,
+        "peak_slots": 8,
+        "scheduler_iterations": 142,
+        "attempts": 256,
+        "released": 8,
+        "requests": 264,
+        "forward_batches": 228,
+        "forward_tokens": 2120,
+        "padded_tokens": 356,
+        "forced_eos": 237,
+        "unused_last_token": 237,
+        "computed_frames": 237,
+        "cache_hits": 27,
+        "ticks": 164,
+        "cache_entries": 237,
+        "reserved_private_bytes": 163840,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "023ec61e28d10d18df101018e7a715fafa75090c8f5efd52d328d3f9faab3015"
+    },
+    "long128": {
+      "tasks": 8,
+      "identical": 8,
+      "exact_oracle": 8,
+      "ticks": 644,
+      "metrics": {
+        "admitted": 8,
+        "peak_slots": 8,
+        "scheduler_iterations": 558,
+        "attempts": 1024,
+        "released": 8,
+        "requests": 1032,
+        "forward_batches": 879,
+        "forward_tokens": 7460,
+        "padded_tokens": 920,
+        "forced_eos": 791,
+        "unused_last_token": 791,
+        "computed_frames": 791,
+        "cache_hits": 241,
+        "ticks": 644,
+        "cache_entries": 791,
+        "reserved_private_bytes": 163840,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "5388973a8da2263e827ae7d33c4edf681f4511109bdceb7fefe533dd1863d3f0"
+    },
+    "long256": {
+      "tasks": 8,
+      "identical": 8,
+      "exact_oracle": 8,
+      "ticks": 1284,
+      "metrics": {
+        "admitted": 8,
+        "peak_slots": 8,
+        "scheduler_iterations": 1112,
+        "attempts": 2048,
+        "released": 8,
+        "requests": 2056,
+        "forward_batches": 1684,
+        "forward_tokens": 14000,
+        "padded_tokens": 1404,
+        "forced_eos": 1433,
+        "unused_last_token": 1433,
+        "computed_frames": 1433,
+        "cache_hits": 623,
+        "ticks": 1284,
+        "cache_entries": 1433,
+        "reserved_private_bytes": 163840,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "efe1221616d59edbeb62d56acb3d7fd2a96c5b9e1f00072c7db23c3f269179e3"
+    }
+  },
+  "benchmarks": {
+    "dynamic128/8": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          1.2368214229999808,
+          1.170632129000012,
+          1.1544190139999841
+        ],
+        "cache": [
+          1.0892688550000003,
+          1.051117206000015,
+          1.043757702999983
+        ],
+        "warm": [
+          0.005681423999988056,
+          0.006219127000008484,
+          0.0057146859999761546
+        ]
+      },
+      "median_seconds": {
+        "v05": 1.170632129000012,
+        "cache": 1.051117206000015,
+        "warm": 0.0057146859999761546
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 1.1137027558085615,
+        "warm": 204.84627309442664
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 742,
+          "forward_tokens": 6663,
+          "prefill_batches": 336,
+          "padded_frame_tokens": 948,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 299,
+          "released": 128,
+          "peak_slots": 8,
+          "slot_reuses": 120,
+          "reserved_private_bytes": 163840,
+          "max_logit_error": 0.0,
+          "ticks": 410,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 8,
+          "scheduler_iterations": 389,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 818,
+          "forward_tokens": 4416,
+          "padded_tokens": 504,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 173,
+          "coalesced": 1,
+          "ticks": 410,
+          "cache_entries": 512,
+          "reserved_private_bytes": 163840,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 8,
+          "scheduler_iterations": 389,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 410,
+          "cache_entries": 512,
+          "reserved_private_bytes": 163840,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "dynamic128/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.5330048059999513,
+          0.5360502600000245,
+          0.5520711730000016
+        ],
+        "skip": [
+          0.5686989130000484,
+          0.5745564929999887,
+          0.5920997849999594
+        ],
+        "packed": [
+          0.539439490999996,
+          0.5524901239999735,
+          0.5593300859999886
+        ],
+        "coalesced": [
+          0.5393261890000076,
+          0.5590315559999794,
+          0.5850218799999993
+        ],
+        "cache": [
+          0.48515686500002175,
+          0.4939924870000141,
+          0.5127108489999728
+        ],
+        "warm": [
+          0.0068177179999793225,
+          0.0047071779999896535,
+          0.007423990999996022
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.5360502600000245,
+        "skip": 0.5745564929999887,
+        "packed": 0.5524901239999735,
+        "coalesced": 0.5590315559999794,
+        "cache": 0.4939924870000141,
+        "warm": 0.0068177179999793225
+      },
+      "speedup": {
+        "v05": 1.0,
+        "skip": 0.932980945356813,
+        "packed": 0.9702440581545132,
+        "coalesced": 0.9588908787825999,
+        "cache": 1.085138487136565,
+        "warm": 78.62605346857266
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 231,
+          "forward_tokens": 6663,
+          "prefill_batches": 106,
+          "padded_frame_tokens": 1766,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 101,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 128,
+          "prefix_unchanged": true
+        },
+        "skip": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 311,
+          "forward_tokens": 5291,
+          "padded_tokens": 1766,
+          "forced_eos": 686,
+          "unused_last_token": 686,
+          "computed_frames": 686,
+          "ticks": 128,
+          "cache_entries": 0,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 0,
+          "prefix_unchanged": true
+        },
+        "packed": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 311,
+          "forward_tokens": 5291,
+          "padded_tokens": 1766,
+          "forced_eos": 686,
+          "unused_last_token": 686,
+          "computed_frames": 686,
+          "ticks": 128,
+          "cache_entries": 0,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "coalesced": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 311,
+          "forward_tokens": 5252,
+          "padded_tokens": 1720,
+          "forced_eos": 677,
+          "unused_last_token": 677,
+          "computed_frames": 677,
+          "coalesced": 9,
+          "ticks": 128,
+          "cache_entries": 0,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 292,
+          "forward_tokens": 4416,
+          "padded_tokens": 988,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 172,
+          "coalesced": 2,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "dynamic128/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.35645031400002836,
+          0.3961567690000152,
+          0.39342597199998863
+        ],
+        "cache": [
+          0.38360204299999623,
+          0.31167075999996996,
+          0.2829186029999846
+        ],
+        "warm": [
+          0.006726079000031859,
+          0.006128589000013562,
+          0.006143751000024622
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.39342597199998863,
+        "cache": 0.31167075999996996,
+        "warm": 0.006143751000024622
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 1.2623127431011705,
+        "warm": 64.03677037015528
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 92,
+          "forward_tokens": 6663,
+          "prefill_batches": 41,
+          "padded_frame_tokens": 1786,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 42,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 51,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 48,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "coalesced": 5,
+          "forward_batches": 96,
+          "forward_tokens": 4416,
+          "padded_tokens": 1056,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 169,
+          "ticks": 51,
+          "cache_entries": 512,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 48,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 51,
+          "cache_entries": 512,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "repeat32/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          3.058664474000011,
+          3.098806394999997,
+          3.069908669999961
+        ],
+        "cache": [
+          0.13495003399998495,
+          0.1403663090000009,
+          0.11957626300005586
+        ],
+        "warm": [
+          0.02025638599997137,
+          0.13478701799999726,
+          0.02548609600000873
+        ]
+      },
+      "median_seconds": {
+        "v05": 3.069908669999961,
+        "cache": 0.13495003399998495,
+        "warm": 0.02548609600000873
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 22.748483857368303,
+        "warm": 120.45425356629394
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 1202,
+          "forward_tokens": 37632,
+          "prefill_batches": 547,
+          "padded_frame_tokens": 96,
+          "mask_changes": 0,
+          "attempts": 4096,
+          "wait_decode_overlap": 537,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 655,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 633,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 15,
+          "forward_batches": 75,
+          "forward_tokens": 448,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4142,
+          "ticks": 655,
+          "cache_entries": 67,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 633,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "cache_hits": 4224,
+          "ticks": 655,
+          "cache_entries": 67,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "repeat32/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          1.8446727879999685,
+          1.7573522189999835,
+          1.7345220170000175
+        ],
+        "cache": [
+          0.06195525800001178,
+          0.06090211999998019,
+          0.059633829000006244
+        ],
+        "warm": [
+          0.021201811000025828,
+          0.02344677599995748,
+          0.019608129999994617
+        ]
+      },
+      "median_seconds": {
+        "v05": 1.7573522189999835,
+        "cache": 0.06090211999998019,
+        "warm": 0.021201811000025828
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 28.855353787364958,
+        "warm": 82.8868920205846
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 241,
+          "forward_tokens": 37632,
+          "prefill_batches": 77,
+          "padded_frame_tokens": 0,
+          "mask_changes": 0,
+          "attempts": 4096,
+          "wait_decode_overlap": 75,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 164,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 142,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 112,
+          "forward_batches": 19,
+          "forward_tokens": 448,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4045,
+          "ticks": 164,
+          "cache_entries": 67,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 142,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "cache_hits": 4224,
+          "ticks": 164,
+          "cache_entries": 67,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "distinct1/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.15601500200000373,
+          0.1572213110000007,
+          0.20923791899997468
+        ],
+        "cache": [
+          0.10671815699998888,
+          0.10596075600000177,
+          0.11472059100003662
+        ],
+        "warm": [
+          0.002953291999972407,
+          0.0026233649999767295,
+          0.0026856389999920793
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.1572213110000007,
+        "cache": 0.10671815699998888,
+        "warm": 0.0026856389999920793
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 1.4732386261132404,
+        "warm": 58.54149087068827
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 66,
+          "forward_tokens": 2432,
+          "prefill_batches": 30,
+          "padded_frame_tokens": 228,
+          "mask_changes": 0,
+          "attempts": 128,
+          "wait_decode_overlap": 20,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 36,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 34,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 56,
+          "forward_tokens": 1448,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 4,
+          "cache_hits": 114,
+          "ticks": 36,
+          "cache_entries": 138,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 34,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "cache_hits": 256,
+          "ticks": 36,
+          "cache_entries": 138,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "distinct1/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.09028534499998386,
+          0.08857865300001322,
+          0.08958051299998715
+        ],
+        "cache": [
+          0.05228752400000758,
+          0.05182432499998413,
+          0.05066861300002756
+        ],
+        "warm": [
+          0.002491806000023189,
+          0.0027885740000215264,
+          0.002591445999996722
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.08958051299998715,
+        "cache": 0.05182432499998413,
+        "warm": 0.002591445999996722
+      },
+      "speedup": {
+        "v05": 1.0,
+        "cache": 1.7285418189241168,
+        "warm": 34.56777142958042
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 13,
+          "forward_tokens": 2432,
+          "prefill_batches": 4,
+          "padded_frame_tokens": 0,
+          "mask_changes": 0,
+          "attempts": 128,
+          "wait_decode_overlap": 2,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 9,
+          "prefix_unchanged": true
+        },
+        "cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 7,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 5,
+          "forward_tokens": 1448,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 32,
+          "cache_hits": 86,
+          "ticks": 9,
+          "cache_entries": 138,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 7,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "cache_hits": 256,
+          "ticks": 9,
+          "cache_entries": 138,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    }
+  },
+  "quick": true,
+  "note": "Timing includes decoder construction and hash checks except warm cache; model load and scoring excluded. Tool calls pure and synthetic wait ticks.",
+  "independent_frame_checks": {
+    "agreement": 355,
+    "n": 355,
+    "unique": 355,
+    "metrics": {
+      "requests": 355,
+      "forward_batches": 14,
+      "forward_tokens": 2691,
+      "padded_tokens": 4,
+      "forced_eos": 355,
+      "unused_last_token": 355,
+      "computed_frames": 355,
+      "evictions": 227
+    }
+  },
+  "complete": true
+}

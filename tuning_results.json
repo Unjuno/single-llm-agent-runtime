@@ -1,0 +1,3812 @@
+{
+  "model": "karpathy/tinyllamas/stories260K",
+  "parameters": 260032,
+  "source_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tuned_sha256": "93bc4727921bdd270feb5bed4681255e443c93baf04bb3cc5f822497475cb340",
+  "tokenizer_sha256": "dfff07d929db979913f166ec94a6f5ecad4c70cfed8eb5c9cbe7e464455e46f5",
+  "seed": 42,
+  "steps": 500,
+  "batch_size": 24,
+  "training_seconds": 35.40609971799995,
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "device": "CPU",
+    "dtype": "FP32",
+    "threads": 2
+  },
+  "training_examples": 160,
+  "heldout_examples": 40,
+  "loss_trace": [
+    {
+      "step": 1,
+      "loss": 9.730398178100586
+    },
+    {
+      "step": 50,
+      "loss": 0.2598744332790375
+    },
+    {
+      "step": 100,
+      "loss": 0.003155479906126857
+    },
+    {
+      "step": 150,
+      "loss": 0.0015095832059159875
+    },
+    {
+      "step": 200,
+      "loss": 0.0004897544858977199
+    },
+    {
+      "step": 250,
+      "loss": 0.0002899780811276287
+    },
+    {
+      "step": 300,
+      "loss": 0.00025492883287370205
+    },
+    {
+      "step": 350,
+      "loss": 0.00019172839529346675
+    },
+    {
+      "step": 400,
+      "loss": 0.00017535158258397132
+    },
+    {
+      "step": 450,
+      "loss": 0.0001568524749018252
+    },
+    {
+      "step": 500,
+      "loss": 0.00013722720905207098
+    }
+  ],
+  "baseline": {
+    "n": 40,
+    "valid_call": 0,
+    "exact_call": 0,
+    "exact_final": 0,
+    "end_to_end": 0,
+    "rows": [
+      {
+        "item": [
+          "add",
+          0,
+          0
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          0,
+          5
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          1,
+          3
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          1,
+          8
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          2,
+          1
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          2,
+          6
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          3,
+          4
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          3,
+          9
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          4,
+          2
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          4,
+          7
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          5,
+          0
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          5,
+          5
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          6,
+          3
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          6,
+          8
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          7,
+          1
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          7,
+          6
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          8,
+          4
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          8,
+          9
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          9,
+          2
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "add",
+          9,
+          7
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          0,
+          0
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          0,
+          5
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          1,
+          3
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          1,
+          8
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          2,
+          1
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          2,
+          6
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          3,
+          4
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          3,
+          9
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          4,
+          2
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          4,
+          7
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          5,
+          0
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          5,
+          5
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          6,
+          3
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          6,
+          8
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          7,
+          1
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          7,
+          6
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          8,
+          4
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          8,
+          9
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          9,
+          2
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      },
+      {
+        "item": [
+          "max",
+          9,
+          7
+        ],
+        "phase": "FAIL",
+        "call": null,
+        "observation": null,
+        "final": null,
+        "failure": "message token limit",
+        "call_correct": false,
+        "final_correct": false,
+        "success": false
+      }
+    ]
+  },
+  "tuned_train": {
+    "n": 160,
+    "valid_call": 160,
+    "exact_call": 160,
+    "exact_final": 160,
+    "end_to_end": 160,
+    "rows": [
+      {
+        "item": [
+          "add",
+          0,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 0 1",
+        "observation": 1,
+        "final": "1",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 0 2",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 0 3",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 0 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 0 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 0 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 0 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 0 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 1 0",
+        "observation": 1,
+        "final": "1",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 1 1",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 1 2",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 1 4",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 1 5",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 1 6",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 1 7",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 1 9",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 2 0",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 2 2",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 2 3",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 2 4",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 2 5",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 2 7",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 2 8",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 2 9",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 3 0",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 3 1",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 3 2",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 3 3",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 3 5",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 3 6",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 3 7",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 3 8",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 4 0",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 4 1",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 4 3",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 4 4",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 4 5",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 4 6",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 4 8",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 4 9",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 5 1",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 5 2",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 5 3",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 5 4",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 5 6",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 5 7",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 5 8",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 5 9",
+        "observation": 14,
+        "final": "14",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 6 0",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 6 1",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 6 2",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 6 4",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 6 5",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 6 6",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 6 7",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 6 9",
+        "observation": 15,
+        "final": "15",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 7 0",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 7 2",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 7 3",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 7 4",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 7 5",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 7 7",
+        "observation": 14,
+        "final": "14",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 7 8",
+        "observation": 15,
+        "final": "15",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 7 9",
+        "observation": 16,
+        "final": "16",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 8 0",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 8 1",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 8 2",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 8 3",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 8 5",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 8 6",
+        "observation": 14,
+        "final": "14",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 8 7",
+        "observation": 15,
+        "final": "15",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 8 8",
+        "observation": 16,
+        "final": "16",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 9 0",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 9 1",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 9 3",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 9 4",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 9 5",
+        "observation": 14,
+        "final": "14",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 9 6",
+        "observation": 15,
+        "final": "15",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 9 8",
+        "observation": 17,
+        "final": "17",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 9 9",
+        "observation": 18,
+        "final": "18",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 0 1",
+        "observation": 1,
+        "final": "1",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 0 2",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 0 3",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 0 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 0 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 0 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 0 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 0 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 1 0",
+        "observation": 1,
+        "final": "1",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 1 1",
+        "observation": 1,
+        "final": "1",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 1 2",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 1 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 1 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 1 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 1 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 1 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 2 0",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 2 2",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 2 3",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 2 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 2 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 2 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 2 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 2 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 3 0",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 3 1",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 3 2",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 3 3",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 3 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 3 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 3 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 3 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 4 0",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 4 1",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 4 3",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 4 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 4 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 4 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 4 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 4 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 5 1",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 5 2",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 5 3",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 5 4",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 5 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 5 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 5 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 5 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 6 0",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 6 1",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 6 2",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 6 4",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 6 5",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 6 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 6 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 6 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 7 0",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 7 2",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 7 3",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 7 4",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 7 5",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 7 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 7 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 7 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 8 0",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 8 1",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 8 2",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 8 3",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 8 5",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 8 6",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 8 7",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 8 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 9 0",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 9 1",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 9 3",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 9 4",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 9 5",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 9 6",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 9 8",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 9 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      }
+    ]
+  },
+  "tuned_test": {
+    "n": 40,
+    "valid_call": 40,
+    "exact_call": 40,
+    "exact_final": 40,
+    "end_to_end": 40,
+    "rows": [
+      {
+        "item": [
+          "add",
+          0,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 0 0",
+        "observation": 0,
+        "final": "0",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          0,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 0 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 1 3",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          1,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 1 8",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 2 1",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          2,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 2 6",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 3 4",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          3,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 3 9",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 4 2",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          4,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 4 7",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          0
+        ],
+        "phase": "DONE",
+        "call": "add 5 0",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          5,
+          5
+        ],
+        "phase": "DONE",
+        "call": "add 5 5",
+        "observation": 10,
+        "final": "10",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          3
+        ],
+        "phase": "DONE",
+        "call": "add 6 3",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          6,
+          8
+        ],
+        "phase": "DONE",
+        "call": "add 6 8",
+        "observation": 14,
+        "final": "14",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          1
+        ],
+        "phase": "DONE",
+        "call": "add 7 1",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          7,
+          6
+        ],
+        "phase": "DONE",
+        "call": "add 7 6",
+        "observation": 13,
+        "final": "13",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          4
+        ],
+        "phase": "DONE",
+        "call": "add 8 4",
+        "observation": 12,
+        "final": "12",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          8,
+          9
+        ],
+        "phase": "DONE",
+        "call": "add 8 9",
+        "observation": 17,
+        "final": "17",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          2
+        ],
+        "phase": "DONE",
+        "call": "add 9 2",
+        "observation": 11,
+        "final": "11",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "add",
+          9,
+          7
+        ],
+        "phase": "DONE",
+        "call": "add 9 7",
+        "observation": 16,
+        "final": "16",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 0 0",
+        "observation": 0,
+        "final": "0",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          0,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 0 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 1 3",
+        "observation": 3,
+        "final": "3",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          1,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 1 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 2 1",
+        "observation": 2,
+        "final": "2",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          2,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 2 6",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 3 4",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          3,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 3 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 4 2",
+        "observation": 4,
+        "final": "4",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          4,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 4 7",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          0
+        ],
+        "phase": "DONE",
+        "call": "max 5 0",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          5,
+          5
+        ],
+        "phase": "DONE",
+        "call": "max 5 5",
+        "observation": 5,
+        "final": "5",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          3
+        ],
+        "phase": "DONE",
+        "call": "max 6 3",
+        "observation": 6,
+        "final": "6",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          6,
+          8
+        ],
+        "phase": "DONE",
+        "call": "max 6 8",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          1
+        ],
+        "phase": "DONE",
+        "call": "max 7 1",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          7,
+          6
+        ],
+        "phase": "DONE",
+        "call": "max 7 6",
+        "observation": 7,
+        "final": "7",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          4
+        ],
+        "phase": "DONE",
+        "call": "max 8 4",
+        "observation": 8,
+        "final": "8",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          8,
+          9
+        ],
+        "phase": "DONE",
+        "call": "max 8 9",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          2
+        ],
+        "phase": "DONE",
+        "call": "max 9 2",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      },
+      {
+        "item": [
+          "max",
+          9,
+          7
+        ],
+        "phase": "DONE",
+        "call": "max 9 7",
+        "observation": 9,
+        "final": "9",
+        "failure": null,
+        "call_correct": true,
+        "final_correct": true,
+        "success": true
+      }
+    ]
+  },
+  "demo": [
+    {
+      "item": [
+        "add",
+        1,
+        3
+      ],
+      "phase": "DONE",
+      "call": "add 1 3",
+      "observation": 4,
+      "final": "4",
+      "failure": null,
+      "call_correct": true,
+      "final_correct": true,
+      "success": true
+    },
+    {
+      "item": [
+        "max",
+        2,
+        1
+      ],
+      "phase": "DONE",
+      "call": "max 2 1",
+      "observation": 2,
+      "final": "2",
+      "failure": null,
+      "call_correct": true,
+      "final_correct": true,
+      "success": true
+    },
+    {
+      "item": [
+        "add",
+        4,
+        2
+      ],
+      "phase": "DONE",
+      "call": "add 4 2",
+      "observation": 6,
+      "final": "6",
+      "failure": null,
+      "call_correct": true,
+      "final_correct": true,
+      "success": true
+    }
+  ],
+  "runtime_checks": {
+    "events": [
+      {
+        "tick": 7,
+        "agent": 0,
+        "event": "CALL",
+        "call": "add 1 3",
+        "due": 9
+      },
+      {
+        "tick": 7,
+        "agent": 1,
+        "event": "CALL",
+        "call": "max 2 1",
+        "due": 10
+      },
+      {
+        "tick": 7,
+        "agent": 2,
+        "event": "CALL",
+        "call": "add 4 2",
+        "due": 11
+      },
+      {
+        "tick": 9,
+        "agent": 0,
+        "event": "RESUME",
+        "value": 4
+      },
+      {
+        "tick": 10,
+        "agent": 1,
+        "event": "RESUME",
+        "value": 2
+      },
+      {
+        "tick": 11,
+        "agent": 2,
+        "event": "RESUME",
+        "value": 6
+      },
+      {
+        "tick": 11,
+        "agent": 0,
+        "event": "DONE",
+        "final": "4"
+      },
+      {
+        "tick": 12,
+        "agent": 1,
+        "event": "DONE",
+        "final": "2"
+      },
+      {
+        "tick": 13,
+        "agent": 2,
+        "event": "DONE",
+        "final": "6"
+      }
+    ],
+    "comparisons": 33,
+    "max_logit_error": 1.52587890625e-05,
+    "inactive_checks": 6,
+    "ticks_with_wait_and_decode": 2,
+    "prefix_unchanged": true
+  },
+  "limitations": [
+    "Synthetic English fixed templates, single tool call per task, digits 0-9 only; no arbitrary tool use or general instruction following.",
+    "Greedy unconstrained generation; tool calls are parsed and allowlisted, not executed as code.",
+    "Tool wait is simulated. Held-out operand pairs, not new templates or tools.",
+    "No external I/O."
+  ]
+}

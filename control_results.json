@@ -1,0 +1,10185 @@
+{
+  "checkpoint_sha256": "62486a107d9bf1fd850c2df40b8b83f36072137322fb009c84735331eb0baf45",
+  "parent_sha256": "93bc4727921bdd270feb5bed4681255e443c93baf04bb3cc5f822497475cb340",
+  "train_counts": [
+    10,
+    160,
+    400
+  ],
+  "test_counts": [
+    10,
+    40,
+    100
+  ],
+  "seed": 2026,
+  "steps": 500,
+  "batch_size": 24,
+  "threads": 2,
+  "torch": "2.10.0+cpu",
+  "python": "3.13.5",
+  "dtype": "FP32",
+  "train_seconds": 49.59626360199991,
+  "loss_trace": [
+    [
+      1,
+      4.575653553009033
+    ],
+    [
+      100,
+      0.04222981259226799
+    ],
+    [
+      200,
+      0.03723182529211044
+    ],
+    [
+      300,
+      0.001056699431501329
+    ],
+    [
+      400,
+      7.032916619209573e-05
+    ],
+    [
+      500,
+      5.180474545340985e-05
+    ]
+  ],
+  "heldout": {
+    "direct": {
+      "n": 10,
+      "success": 10,
+      "rows": [
+        {
+          "task": [
+            "direct",
+            "Say",
+            0
+          ],
+          "prompt": "Say 0.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 0,
+          "expected_calls": [],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Say",
+            2
+          ],
+          "prompt": "Say 2.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 2,
+          "expected_calls": [],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Say",
+            4
+          ],
+          "prompt": "Say 4.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 4,
+          "expected_calls": [],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Say",
+            6
+          ],
+          "prompt": "Say 6.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 6,
+          "expected_calls": [],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Say",
+            8
+          ],
+          "prompt": "Say 8.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 8,
+          "expected_calls": [],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Tell",
+            1
+          ],
+          "prompt": "Tell 1.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 1,
+          "expected_calls": [],
+          "expected_final": 1,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Tell",
+            3
+          ],
+          "prompt": "Tell 3.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 3,
+          "expected_calls": [],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Tell",
+            5
+          ],
+          "prompt": "Tell 5.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 5,
+          "expected_calls": [],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Tell",
+            7
+          ],
+          "prompt": "Tell 7.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 7,
+          "expected_calls": [],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "direct",
+            "Tell",
+            9
+          ],
+          "prompt": "Tell 9.",
+          "status": "DONE",
+          "calls": [],
+          "observations": [],
+          "final": 9,
+          "expected_calls": [],
+          "expected_final": 9,
+          "success": true
+        }
+      ]
+    },
+    "one": {
+      "n": 40,
+      "success": 40,
+      "rows": [
+        {
+          "task": [
+            "one",
+            "add",
+            0,
+            0
+          ],
+          "prompt": "Sum 0 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            0,
+            5
+          ],
+          "prompt": "Sum 0 5.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              5
+            ]
+          ],
+          "observations": [
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              5
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            1,
+            3
+          ],
+          "prompt": "Sum 1 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            1,
+            8
+          ],
+          "prompt": "Sum 1 8.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              8
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              8
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            2,
+            1
+          ],
+          "prompt": "Sum 2 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            2,
+            6
+          ],
+          "prompt": "Sum 2 6.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              6
+            ]
+          ],
+          "observations": [
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              6
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            3,
+            4
+          ],
+          "prompt": "Sum 3 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            3,
+            9
+          ],
+          "prompt": "Sum 3 9.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              9
+            ]
+          ],
+          "observations": [
+            12
+          ],
+          "final": 12,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              9
+            ]
+          ],
+          "expected_final": 12,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            4,
+            2
+          ],
+          "prompt": "Sum 4 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            4,
+            7
+          ],
+          "prompt": "Sum 4 7.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              7
+            ]
+          ],
+          "observations": [
+            11
+          ],
+          "final": 11,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              7
+            ]
+          ],
+          "expected_final": 11,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            5,
+            0
+          ],
+          "prompt": "Sum 5 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              5,
+              0
+            ]
+          ],
+          "observations": [
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              5,
+              0
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            5,
+            5
+          ],
+          "prompt": "Sum 5 5.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              5,
+              5
+            ]
+          ],
+          "observations": [
+            10
+          ],
+          "final": 10,
+          "expected_calls": [
+            [
+              "add",
+              5,
+              5
+            ]
+          ],
+          "expected_final": 10,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            6,
+            3
+          ],
+          "prompt": "Sum 6 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              6,
+              3
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "add",
+              6,
+              3
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            6,
+            8
+          ],
+          "prompt": "Sum 6 8.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              6,
+              8
+            ]
+          ],
+          "observations": [
+            14
+          ],
+          "final": 14,
+          "expected_calls": [
+            [
+              "add",
+              6,
+              8
+            ]
+          ],
+          "expected_final": 14,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            7,
+            1
+          ],
+          "prompt": "Sum 7 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              7,
+              1
+            ]
+          ],
+          "observations": [
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              7,
+              1
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            7,
+            6
+          ],
+          "prompt": "Sum 7 6.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              7,
+              6
+            ]
+          ],
+          "observations": [
+            13
+          ],
+          "final": 13,
+          "expected_calls": [
+            [
+              "add",
+              7,
+              6
+            ]
+          ],
+          "expected_final": 13,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            8,
+            4
+          ],
+          "prompt": "Sum 8 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              8,
+              4
+            ]
+          ],
+          "observations": [
+            12
+          ],
+          "final": 12,
+          "expected_calls": [
+            [
+              "add",
+              8,
+              4
+            ]
+          ],
+          "expected_final": 12,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            8,
+            9
+          ],
+          "prompt": "Sum 8 9.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              8,
+              9
+            ]
+          ],
+          "observations": [
+            17
+          ],
+          "final": 17,
+          "expected_calls": [
+            [
+              "add",
+              8,
+              9
+            ]
+          ],
+          "expected_final": 17,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            9,
+            2
+          ],
+          "prompt": "Sum 9 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              9,
+              2
+            ]
+          ],
+          "observations": [
+            11
+          ],
+          "final": 11,
+          "expected_calls": [
+            [
+              "add",
+              9,
+              2
+            ]
+          ],
+          "expected_final": 11,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "add",
+            9,
+            7
+          ],
+          "prompt": "Sum 9 7.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              9,
+              7
+            ]
+          ],
+          "observations": [
+            16
+          ],
+          "final": 16,
+          "expected_calls": [
+            [
+              "add",
+              9,
+              7
+            ]
+          ],
+          "expected_final": 16,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            0,
+            0
+          ],
+          "prompt": "Bigger 0 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            0,
+            5
+          ],
+          "prompt": "Bigger 0 5.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              5
+            ]
+          ],
+          "observations": [
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              5
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            1,
+            3
+          ],
+          "prompt": "Bigger 1 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            1,
+            8
+          ],
+          "prompt": "Bigger 1 8.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              8
+            ]
+          ],
+          "observations": [
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              8
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            2,
+            1
+          ],
+          "prompt": "Bigger 2 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            2,
+            6
+          ],
+          "prompt": "Bigger 2 6.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              6
+            ]
+          ],
+          "observations": [
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              6
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            3,
+            4
+          ],
+          "prompt": "Bigger 3 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            3,
+            9
+          ],
+          "prompt": "Bigger 3 9.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              9
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              9
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            4,
+            2
+          ],
+          "prompt": "Bigger 4 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            4,
+            7
+          ],
+          "prompt": "Bigger 4 7.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              7
+            ]
+          ],
+          "observations": [
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              7
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            5,
+            0
+          ],
+          "prompt": "Bigger 5 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              5,
+              0
+            ]
+          ],
+          "observations": [
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              5,
+              0
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            5,
+            5
+          ],
+          "prompt": "Bigger 5 5.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              5,
+              5
+            ]
+          ],
+          "observations": [
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              5,
+              5
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            6,
+            3
+          ],
+          "prompt": "Bigger 6 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              6,
+              3
+            ]
+          ],
+          "observations": [
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "max",
+              6,
+              3
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            6,
+            8
+          ],
+          "prompt": "Bigger 6 8.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              6,
+              8
+            ]
+          ],
+          "observations": [
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "max",
+              6,
+              8
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            7,
+            1
+          ],
+          "prompt": "Bigger 7 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              7,
+              1
+            ]
+          ],
+          "observations": [
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              7,
+              1
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            7,
+            6
+          ],
+          "prompt": "Bigger 7 6.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              7,
+              6
+            ]
+          ],
+          "observations": [
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              7,
+              6
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            8,
+            4
+          ],
+          "prompt": "Bigger 8 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              8,
+              4
+            ]
+          ],
+          "observations": [
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "max",
+              8,
+              4
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            8,
+            9
+          ],
+          "prompt": "Bigger 8 9.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              8,
+              9
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "max",
+              8,
+              9
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            9,
+            2
+          ],
+          "prompt": "Bigger 9 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              9,
+              2
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "max",
+              9,
+              2
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "one",
+            "max",
+            9,
+            7
+          ],
+          "prompt": "Bigger 9 7.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              9,
+              7
+            ]
+          ],
+          "observations": [
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "max",
+              9,
+              7
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        }
+      ]
+    },
+    "two": {
+      "n": 100,
+      "success": 100,
+      "rows": [
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            0,
+            "add",
+            0
+          ],
+          "prompt": "Sum 0 0 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              0
+            ],
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0,
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              0
+            ],
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            1,
+            "add",
+            1
+          ],
+          "prompt": "Sum 0 1 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              1
+            ],
+            [
+              "add",
+              1,
+              1
+            ]
+          ],
+          "observations": [
+            1,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              1
+            ],
+            [
+              "add",
+              1,
+              1
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            2,
+            "add",
+            2
+          ],
+          "prompt": "Sum 0 2 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              2
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              2
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            3,
+            "add",
+            3
+          ],
+          "prompt": "Sum 0 3 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              3
+            ],
+            [
+              "add",
+              3,
+              3
+            ]
+          ],
+          "observations": [
+            3,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              3
+            ],
+            [
+              "add",
+              3,
+              3
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            4,
+            "add",
+            4
+          ],
+          "prompt": "Sum 0 4 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              4
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              4
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            0,
+            "add",
+            3
+          ],
+          "prompt": "Sum 1 0 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              0
+            ],
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            1,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              0
+            ],
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            1,
+            "add",
+            4
+          ],
+          "prompt": "Sum 1 1 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              1
+            ],
+            [
+              "add",
+              2,
+              4
+            ]
+          ],
+          "observations": [
+            2,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              1
+            ],
+            [
+              "add",
+              2,
+              4
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            2,
+            "add",
+            0
+          ],
+          "prompt": "Sum 1 2 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              2
+            ],
+            [
+              "add",
+              3,
+              0
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              2
+            ],
+            [
+              "add",
+              3,
+              0
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            3,
+            "add",
+            1
+          ],
+          "prompt": "Sum 1 3 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              3
+            ],
+            [
+              "add",
+              4,
+              1
+            ]
+          ],
+          "observations": [
+            4,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              3
+            ],
+            [
+              "add",
+              4,
+              1
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            4,
+            "add",
+            2
+          ],
+          "prompt": "Sum 1 4 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              4
+            ],
+            [
+              "add",
+              5,
+              2
+            ]
+          ],
+          "observations": [
+            5,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              4
+            ],
+            [
+              "add",
+              5,
+              2
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            0,
+            "add",
+            1
+          ],
+          "prompt": "Sum 2 0 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              0
+            ],
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            2,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              0
+            ],
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            1,
+            "add",
+            2
+          ],
+          "prompt": "Sum 2 1 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              1
+            ],
+            [
+              "add",
+              3,
+              2
+            ]
+          ],
+          "observations": [
+            3,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              1
+            ],
+            [
+              "add",
+              3,
+              2
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            2,
+            "add",
+            3
+          ],
+          "prompt": "Sum 2 2 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              2
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              2
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            3,
+            "add",
+            4
+          ],
+          "prompt": "Sum 2 3 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              3
+            ],
+            [
+              "add",
+              5,
+              4
+            ]
+          ],
+          "observations": [
+            5,
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              3
+            ],
+            [
+              "add",
+              5,
+              4
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            4,
+            "add",
+            0
+          ],
+          "prompt": "Sum 2 4 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              4
+            ],
+            [
+              "add",
+              6,
+              0
+            ]
+          ],
+          "observations": [
+            6,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              4
+            ],
+            [
+              "add",
+              6,
+              0
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            0,
+            "add",
+            4
+          ],
+          "prompt": "Sum 3 0 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              0
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              0
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            1,
+            "add",
+            0
+          ],
+          "prompt": "Sum 3 1 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              1
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              1
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            2,
+            "add",
+            1
+          ],
+          "prompt": "Sum 3 2 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              2
+            ],
+            [
+              "add",
+              5,
+              1
+            ]
+          ],
+          "observations": [
+            5,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              2
+            ],
+            [
+              "add",
+              5,
+              1
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            3,
+            "add",
+            2
+          ],
+          "prompt": "Sum 3 3 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              3
+            ],
+            [
+              "add",
+              6,
+              2
+            ]
+          ],
+          "observations": [
+            6,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              3
+            ],
+            [
+              "add",
+              6,
+              2
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            4,
+            "add",
+            3
+          ],
+          "prompt": "Sum 3 4 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              4
+            ],
+            [
+              "add",
+              7,
+              3
+            ]
+          ],
+          "observations": [
+            7,
+            10
+          ],
+          "final": 10,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              4
+            ],
+            [
+              "add",
+              7,
+              3
+            ]
+          ],
+          "expected_final": 10,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            0,
+            "add",
+            2
+          ],
+          "prompt": "Sum 4 0 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              0
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              0
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            1,
+            "add",
+            3
+          ],
+          "prompt": "Sum 4 1 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              1
+            ],
+            [
+              "add",
+              5,
+              3
+            ]
+          ],
+          "observations": [
+            5,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              1
+            ],
+            [
+              "add",
+              5,
+              3
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            2,
+            "add",
+            4
+          ],
+          "prompt": "Sum 4 2 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              2
+            ],
+            [
+              "add",
+              6,
+              4
+            ]
+          ],
+          "observations": [
+            6,
+            10
+          ],
+          "final": 10,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              2
+            ],
+            [
+              "add",
+              6,
+              4
+            ]
+          ],
+          "expected_final": 10,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            3,
+            "add",
+            0
+          ],
+          "prompt": "Sum 4 3 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              3
+            ],
+            [
+              "add",
+              7,
+              0
+            ]
+          ],
+          "observations": [
+            7,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              3
+            ],
+            [
+              "add",
+              7,
+              0
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            4,
+            "add",
+            1
+          ],
+          "prompt": "Sum 4 4 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              4
+            ],
+            [
+              "add",
+              8,
+              1
+            ]
+          ],
+          "observations": [
+            8,
+            9
+          ],
+          "final": 9,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              4
+            ],
+            [
+              "add",
+              8,
+              1
+            ]
+          ],
+          "expected_final": 9,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            0,
+            "max",
+            0
+          ],
+          "prompt": "Sum 0 0 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              0
+            ],
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0,
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              0
+            ],
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            1,
+            "max",
+            1
+          ],
+          "prompt": "Sum 0 1 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              1
+            ],
+            [
+              "max",
+              1,
+              1
+            ]
+          ],
+          "observations": [
+            1,
+            1
+          ],
+          "final": 1,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              1
+            ],
+            [
+              "max",
+              1,
+              1
+            ]
+          ],
+          "expected_final": 1,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            2,
+            "max",
+            2
+          ],
+          "prompt": "Sum 0 2 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              2
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              2
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            3,
+            "max",
+            3
+          ],
+          "prompt": "Sum 0 3 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              3
+            ],
+            [
+              "max",
+              3,
+              3
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              3
+            ],
+            [
+              "max",
+              3,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            0,
+            4,
+            "max",
+            4
+          ],
+          "prompt": "Sum 0 4 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              0,
+              4
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              0,
+              4
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            0,
+            "max",
+            3
+          ],
+          "prompt": "Sum 1 0 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              0
+            ],
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            1,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              0
+            ],
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            1,
+            "max",
+            4
+          ],
+          "prompt": "Sum 1 1 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              1
+            ],
+            [
+              "max",
+              2,
+              4
+            ]
+          ],
+          "observations": [
+            2,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              1
+            ],
+            [
+              "max",
+              2,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            2,
+            "max",
+            0
+          ],
+          "prompt": "Sum 1 2 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              2
+            ],
+            [
+              "max",
+              3,
+              0
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              2
+            ],
+            [
+              "max",
+              3,
+              0
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            3,
+            "max",
+            1
+          ],
+          "prompt": "Sum 1 3 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              3
+            ],
+            [
+              "max",
+              4,
+              1
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              3
+            ],
+            [
+              "max",
+              4,
+              1
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            1,
+            4,
+            "max",
+            2
+          ],
+          "prompt": "Sum 1 4 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              1,
+              4
+            ],
+            [
+              "max",
+              5,
+              2
+            ]
+          ],
+          "observations": [
+            5,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              1,
+              4
+            ],
+            [
+              "max",
+              5,
+              2
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            0,
+            "max",
+            1
+          ],
+          "prompt": "Sum 2 0 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              0
+            ],
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              0
+            ],
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            1,
+            "max",
+            2
+          ],
+          "prompt": "Sum 2 1 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              1
+            ],
+            [
+              "max",
+              3,
+              2
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              1
+            ],
+            [
+              "max",
+              3,
+              2
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            2,
+            "max",
+            3
+          ],
+          "prompt": "Sum 2 2 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              2
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              2
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            3,
+            "max",
+            4
+          ],
+          "prompt": "Sum 2 3 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              3
+            ],
+            [
+              "max",
+              5,
+              4
+            ]
+          ],
+          "observations": [
+            5,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              3
+            ],
+            [
+              "max",
+              5,
+              4
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            2,
+            4,
+            "max",
+            0
+          ],
+          "prompt": "Sum 2 4 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              2,
+              4
+            ],
+            [
+              "max",
+              6,
+              0
+            ]
+          ],
+          "observations": [
+            6,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              2,
+              4
+            ],
+            [
+              "max",
+              6,
+              0
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            0,
+            "max",
+            4
+          ],
+          "prompt": "Sum 3 0 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              0
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              0
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            1,
+            "max",
+            0
+          ],
+          "prompt": "Sum 3 1 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              1
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              1
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            2,
+            "max",
+            1
+          ],
+          "prompt": "Sum 3 2 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              2
+            ],
+            [
+              "max",
+              5,
+              1
+            ]
+          ],
+          "observations": [
+            5,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              2
+            ],
+            [
+              "max",
+              5,
+              1
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            3,
+            "max",
+            2
+          ],
+          "prompt": "Sum 3 3 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              3
+            ],
+            [
+              "max",
+              6,
+              2
+            ]
+          ],
+          "observations": [
+            6,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              3
+            ],
+            [
+              "max",
+              6,
+              2
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            3,
+            4,
+            "max",
+            3
+          ],
+          "prompt": "Sum 3 4 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              3,
+              4
+            ],
+            [
+              "max",
+              7,
+              3
+            ]
+          ],
+          "observations": [
+            7,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              3,
+              4
+            ],
+            [
+              "max",
+              7,
+              3
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            0,
+            "max",
+            2
+          ],
+          "prompt": "Sum 4 0 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              0
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              0
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            1,
+            "max",
+            3
+          ],
+          "prompt": "Sum 4 1 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              1
+            ],
+            [
+              "max",
+              5,
+              3
+            ]
+          ],
+          "observations": [
+            5,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              1
+            ],
+            [
+              "max",
+              5,
+              3
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            2,
+            "max",
+            4
+          ],
+          "prompt": "Sum 4 2 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              2
+            ],
+            [
+              "max",
+              6,
+              4
+            ]
+          ],
+          "observations": [
+            6,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              2
+            ],
+            [
+              "max",
+              6,
+              4
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            3,
+            "max",
+            0
+          ],
+          "prompt": "Sum 4 3 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              3
+            ],
+            [
+              "max",
+              7,
+              0
+            ]
+          ],
+          "observations": [
+            7,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              3
+            ],
+            [
+              "max",
+              7,
+              0
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "add",
+            4,
+            4,
+            "max",
+            1
+          ],
+          "prompt": "Sum 4 4 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "add",
+              4,
+              4
+            ],
+            [
+              "max",
+              8,
+              1
+            ]
+          ],
+          "observations": [
+            8,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "add",
+              4,
+              4
+            ],
+            [
+              "max",
+              8,
+              1
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            0,
+            "add",
+            0
+          ],
+          "prompt": "Bigger 0 0 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              0
+            ],
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0,
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              0
+            ],
+            [
+              "add",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            1,
+            "add",
+            1
+          ],
+          "prompt": "Bigger 0 1 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              1
+            ],
+            [
+              "add",
+              1,
+              1
+            ]
+          ],
+          "observations": [
+            1,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              1
+            ],
+            [
+              "add",
+              1,
+              1
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            2,
+            "add",
+            2
+          ],
+          "prompt": "Bigger 0 2 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              2
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              2
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            3,
+            "add",
+            3
+          ],
+          "prompt": "Bigger 0 3 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              3
+            ],
+            [
+              "add",
+              3,
+              3
+            ]
+          ],
+          "observations": [
+            3,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              3
+            ],
+            [
+              "add",
+              3,
+              3
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            4,
+            "add",
+            4
+          ],
+          "prompt": "Bigger 0 4 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              4
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              4
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            0,
+            "add",
+            3
+          ],
+          "prompt": "Bigger 1 0 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              0
+            ],
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            1,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              0
+            ],
+            [
+              "add",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            1,
+            "add",
+            4
+          ],
+          "prompt": "Bigger 1 1 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              1
+            ],
+            [
+              "add",
+              1,
+              4
+            ]
+          ],
+          "observations": [
+            1,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              1
+            ],
+            [
+              "add",
+              1,
+              4
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            2,
+            "add",
+            0
+          ],
+          "prompt": "Bigger 1 2 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              2
+            ],
+            [
+              "add",
+              2,
+              0
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              2
+            ],
+            [
+              "add",
+              2,
+              0
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            3,
+            "add",
+            1
+          ],
+          "prompt": "Bigger 1 3 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              3
+            ],
+            [
+              "add",
+              3,
+              1
+            ]
+          ],
+          "observations": [
+            3,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              3
+            ],
+            [
+              "add",
+              3,
+              1
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            4,
+            "add",
+            2
+          ],
+          "prompt": "Bigger 1 4 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              4
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              4
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            0,
+            "add",
+            1
+          ],
+          "prompt": "Bigger 2 0 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              0
+            ],
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            2,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              0
+            ],
+            [
+              "add",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            1,
+            "add",
+            2
+          ],
+          "prompt": "Bigger 2 1 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              1
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              1
+            ],
+            [
+              "add",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            2,
+            "add",
+            3
+          ],
+          "prompt": "Bigger 2 2 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              2
+            ],
+            [
+              "add",
+              2,
+              3
+            ]
+          ],
+          "observations": [
+            2,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              2
+            ],
+            [
+              "add",
+              2,
+              3
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            3,
+            "add",
+            4
+          ],
+          "prompt": "Bigger 2 3 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              3
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              3
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            4,
+            "add",
+            0
+          ],
+          "prompt": "Bigger 2 4 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              4
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              4
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            0,
+            "add",
+            4
+          ],
+          "prompt": "Bigger 3 0 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              0
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              0
+            ],
+            [
+              "add",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            1,
+            "add",
+            0
+          ],
+          "prompt": "Bigger 3 1 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              1
+            ],
+            [
+              "add",
+              3,
+              0
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              1
+            ],
+            [
+              "add",
+              3,
+              0
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            2,
+            "add",
+            1
+          ],
+          "prompt": "Bigger 3 2 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              2
+            ],
+            [
+              "add",
+              3,
+              1
+            ]
+          ],
+          "observations": [
+            3,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              2
+            ],
+            [
+              "add",
+              3,
+              1
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            3,
+            "add",
+            2
+          ],
+          "prompt": "Bigger 3 3 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              3
+            ],
+            [
+              "add",
+              3,
+              2
+            ]
+          ],
+          "observations": [
+            3,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              3
+            ],
+            [
+              "add",
+              3,
+              2
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            4,
+            "add",
+            3
+          ],
+          "prompt": "Bigger 3 4 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              4
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              4
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            0,
+            "add",
+            2
+          ],
+          "prompt": "Bigger 4 0 then sum 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              0
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            6
+          ],
+          "final": 6,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              0
+            ],
+            [
+              "add",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 6,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            1,
+            "add",
+            3
+          ],
+          "prompt": "Bigger 4 1 then sum 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              1
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            7
+          ],
+          "final": 7,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              1
+            ],
+            [
+              "add",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 7,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            2,
+            "add",
+            4
+          ],
+          "prompt": "Bigger 4 2 then sum 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              2
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            8
+          ],
+          "final": 8,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              2
+            ],
+            [
+              "add",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 8,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            3,
+            "add",
+            0
+          ],
+          "prompt": "Bigger 4 3 then sum 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              3
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              3
+            ],
+            [
+              "add",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            4,
+            "add",
+            1
+          ],
+          "prompt": "Bigger 4 4 then sum 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              4
+            ],
+            [
+              "add",
+              4,
+              1
+            ]
+          ],
+          "observations": [
+            4,
+            5
+          ],
+          "final": 5,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              4
+            ],
+            [
+              "add",
+              4,
+              1
+            ]
+          ],
+          "expected_final": 5,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            0,
+            "max",
+            0
+          ],
+          "prompt": "Bigger 0 0 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              0
+            ],
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "observations": [
+            0,
+            0
+          ],
+          "final": 0,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              0
+            ],
+            [
+              "max",
+              0,
+              0
+            ]
+          ],
+          "expected_final": 0,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            1,
+            "max",
+            1
+          ],
+          "prompt": "Bigger 0 1 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              1
+            ],
+            [
+              "max",
+              1,
+              1
+            ]
+          ],
+          "observations": [
+            1,
+            1
+          ],
+          "final": 1,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              1
+            ],
+            [
+              "max",
+              1,
+              1
+            ]
+          ],
+          "expected_final": 1,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            2,
+            "max",
+            2
+          ],
+          "prompt": "Bigger 0 2 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              2
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              2
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            3,
+            "max",
+            3
+          ],
+          "prompt": "Bigger 0 3 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              3
+            ],
+            [
+              "max",
+              3,
+              3
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              3
+            ],
+            [
+              "max",
+              3,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            0,
+            4,
+            "max",
+            4
+          ],
+          "prompt": "Bigger 0 4 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              0,
+              4
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              0,
+              4
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            0,
+            "max",
+            3
+          ],
+          "prompt": "Bigger 1 0 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              0
+            ],
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "observations": [
+            1,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              0
+            ],
+            [
+              "max",
+              1,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            1,
+            "max",
+            4
+          ],
+          "prompt": "Bigger 1 1 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              1
+            ],
+            [
+              "max",
+              1,
+              4
+            ]
+          ],
+          "observations": [
+            1,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              1
+            ],
+            [
+              "max",
+              1,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            2,
+            "max",
+            0
+          ],
+          "prompt": "Bigger 1 2 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              2
+            ],
+            [
+              "max",
+              2,
+              0
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              2
+            ],
+            [
+              "max",
+              2,
+              0
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            3,
+            "max",
+            1
+          ],
+          "prompt": "Bigger 1 3 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              3
+            ],
+            [
+              "max",
+              3,
+              1
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              3
+            ],
+            [
+              "max",
+              3,
+              1
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            1,
+            4,
+            "max",
+            2
+          ],
+          "prompt": "Bigger 1 4 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              1,
+              4
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              1,
+              4
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            0,
+            "max",
+            1
+          ],
+          "prompt": "Bigger 2 0 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              0
+            ],
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              0
+            ],
+            [
+              "max",
+              2,
+              1
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            1,
+            "max",
+            2
+          ],
+          "prompt": "Bigger 2 1 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              1
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "observations": [
+            2,
+            2
+          ],
+          "final": 2,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              1
+            ],
+            [
+              "max",
+              2,
+              2
+            ]
+          ],
+          "expected_final": 2,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            2,
+            "max",
+            3
+          ],
+          "prompt": "Bigger 2 2 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              2
+            ],
+            [
+              "max",
+              2,
+              3
+            ]
+          ],
+          "observations": [
+            2,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              2
+            ],
+            [
+              "max",
+              2,
+              3
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            3,
+            "max",
+            4
+          ],
+          "prompt": "Bigger 2 3 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              3
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              3
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            2,
+            4,
+            "max",
+            0
+          ],
+          "prompt": "Bigger 2 4 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              2,
+              4
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              2,
+              4
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            0,
+            "max",
+            4
+          ],
+          "prompt": "Bigger 3 0 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              0
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "observations": [
+            3,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              0
+            ],
+            [
+              "max",
+              3,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            1,
+            "max",
+            0
+          ],
+          "prompt": "Bigger 3 1 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              1
+            ],
+            [
+              "max",
+              3,
+              0
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              1
+            ],
+            [
+              "max",
+              3,
+              0
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            2,
+            "max",
+            1
+          ],
+          "prompt": "Bigger 3 2 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              2
+            ],
+            [
+              "max",
+              3,
+              1
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              2
+            ],
+            [
+              "max",
+              3,
+              1
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            3,
+            "max",
+            2
+          ],
+          "prompt": "Bigger 3 3 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              3
+            ],
+            [
+              "max",
+              3,
+              2
+            ]
+          ],
+          "observations": [
+            3,
+            3
+          ],
+          "final": 3,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              3
+            ],
+            [
+              "max",
+              3,
+              2
+            ]
+          ],
+          "expected_final": 3,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            3,
+            4,
+            "max",
+            3
+          ],
+          "prompt": "Bigger 3 4 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              3,
+              4
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              3,
+              4
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            0,
+            "max",
+            2
+          ],
+          "prompt": "Bigger 4 0 then bigger 2.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              0
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              0
+            ],
+            [
+              "max",
+              4,
+              2
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            1,
+            "max",
+            3
+          ],
+          "prompt": "Bigger 4 1 then bigger 3.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              1
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              1
+            ],
+            [
+              "max",
+              4,
+              3
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            2,
+            "max",
+            4
+          ],
+          "prompt": "Bigger 4 2 then bigger 4.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              2
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              2
+            ],
+            [
+              "max",
+              4,
+              4
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            3,
+            "max",
+            0
+          ],
+          "prompt": "Bigger 4 3 then bigger 0.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              3
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              3
+            ],
+            [
+              "max",
+              4,
+              0
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        },
+        {
+          "task": [
+            "two",
+            "max",
+            4,
+            4,
+            "max",
+            1
+          ],
+          "prompt": "Bigger 4 4 then bigger 1.",
+          "status": "DONE",
+          "calls": [
+            [
+              "max",
+              4,
+              4
+            ],
+            [
+              "max",
+              4,
+              1
+            ]
+          ],
+          "observations": [
+            4,
+            4
+          ],
+          "final": 4,
+          "expected_calls": [
+            [
+              "max",
+              4,
+              4
+            ],
+            [
+              "max",
+              4,
+              1
+            ]
+          ],
+          "expected_final": 4,
+          "success": true
+        }
+      ]
+    }
+  },
+  "intervention": {
+    "n": 100,
+    "success": 100,
+    "rows": [
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          0,
+          "add",
+          0
+        ],
+        "prompt": "Sum 0 0 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            0
+          ],
+          [
+            "add",
+            1,
+            0
+          ]
+        ],
+        "observations": [
+          1,
+          2
+        ],
+        "final": 2,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            0
+          ],
+          [
+            "add",
+            1,
+            0
+          ]
+        ],
+        "expected_final": 2,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          1,
+          "add",
+          1
+        ],
+        "prompt": "Sum 0 1 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            1
+          ],
+          [
+            "add",
+            2,
+            1
+          ]
+        ],
+        "observations": [
+          2,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            1
+          ],
+          [
+            "add",
+            2,
+            1
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          2,
+          "add",
+          2
+        ],
+        "prompt": "Sum 0 2 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            2
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            2
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          3,
+          "add",
+          3
+        ],
+        "prompt": "Sum 0 3 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            3
+          ],
+          [
+            "add",
+            4,
+            3
+          ]
+        ],
+        "observations": [
+          4,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            3
+          ],
+          [
+            "add",
+            4,
+            3
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          4,
+          "add",
+          4
+        ],
+        "prompt": "Sum 0 4 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            4
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            4
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          0,
+          "add",
+          3
+        ],
+        "prompt": "Sum 1 0 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            0
+          ],
+          [
+            "add",
+            2,
+            3
+          ]
+        ],
+        "observations": [
+          2,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            0
+          ],
+          [
+            "add",
+            2,
+            3
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          1,
+          "add",
+          4
+        ],
+        "prompt": "Sum 1 1 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            1
+          ],
+          [
+            "add",
+            3,
+            4
+          ]
+        ],
+        "observations": [
+          3,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            1
+          ],
+          [
+            "add",
+            3,
+            4
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          2,
+          "add",
+          0
+        ],
+        "prompt": "Sum 1 2 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            2
+          ],
+          [
+            "add",
+            4,
+            0
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            2
+          ],
+          [
+            "add",
+            4,
+            0
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          3,
+          "add",
+          1
+        ],
+        "prompt": "Sum 1 3 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            3
+          ],
+          [
+            "add",
+            5,
+            1
+          ]
+        ],
+        "observations": [
+          5,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            3
+          ],
+          [
+            "add",
+            5,
+            1
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          4,
+          "add",
+          2
+        ],
+        "prompt": "Sum 1 4 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            4
+          ],
+          [
+            "add",
+            6,
+            2
+          ]
+        ],
+        "observations": [
+          6,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            4
+          ],
+          [
+            "add",
+            6,
+            2
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          0,
+          "add",
+          1
+        ],
+        "prompt": "Sum 2 0 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            0
+          ],
+          [
+            "add",
+            3,
+            1
+          ]
+        ],
+        "observations": [
+          3,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            0
+          ],
+          [
+            "add",
+            3,
+            1
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          1,
+          "add",
+          2
+        ],
+        "prompt": "Sum 2 1 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            1
+          ],
+          [
+            "add",
+            4,
+            2
+          ]
+        ],
+        "observations": [
+          4,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            1
+          ],
+          [
+            "add",
+            4,
+            2
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          2,
+          "add",
+          3
+        ],
+        "prompt": "Sum 2 2 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            2
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            2
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          3,
+          "add",
+          4
+        ],
+        "prompt": "Sum 2 3 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            3
+          ],
+          [
+            "add",
+            6,
+            4
+          ]
+        ],
+        "observations": [
+          6,
+          11
+        ],
+        "final": 11,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            3
+          ],
+          [
+            "add",
+            6,
+            4
+          ]
+        ],
+        "expected_final": 11,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          4,
+          "add",
+          0
+        ],
+        "prompt": "Sum 2 4 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            4
+          ],
+          [
+            "add",
+            7,
+            0
+          ]
+        ],
+        "observations": [
+          7,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            4
+          ],
+          [
+            "add",
+            7,
+            0
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          0,
+          "add",
+          4
+        ],
+        "prompt": "Sum 3 0 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            0
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            0
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          1,
+          "add",
+          0
+        ],
+        "prompt": "Sum 3 1 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            1
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            1
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          2,
+          "add",
+          1
+        ],
+        "prompt": "Sum 3 2 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            2
+          ],
+          [
+            "add",
+            6,
+            1
+          ]
+        ],
+        "observations": [
+          6,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            2
+          ],
+          [
+            "add",
+            6,
+            1
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          3,
+          "add",
+          2
+        ],
+        "prompt": "Sum 3 3 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            3
+          ],
+          [
+            "add",
+            7,
+            2
+          ]
+        ],
+        "observations": [
+          7,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            3
+          ],
+          [
+            "add",
+            7,
+            2
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          4,
+          "add",
+          3
+        ],
+        "prompt": "Sum 3 4 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            4
+          ],
+          [
+            "add",
+            8,
+            3
+          ]
+        ],
+        "observations": [
+          8,
+          12
+        ],
+        "final": 12,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            4
+          ],
+          [
+            "add",
+            8,
+            3
+          ]
+        ],
+        "expected_final": 12,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          0,
+          "add",
+          2
+        ],
+        "prompt": "Sum 4 0 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            0
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            0
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          1,
+          "add",
+          3
+        ],
+        "prompt": "Sum 4 1 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            1
+          ],
+          [
+            "add",
+            6,
+            3
+          ]
+        ],
+        "observations": [
+          6,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            1
+          ],
+          [
+            "add",
+            6,
+            3
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          2,
+          "add",
+          4
+        ],
+        "prompt": "Sum 4 2 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            2
+          ],
+          [
+            "add",
+            7,
+            4
+          ]
+        ],
+        "observations": [
+          7,
+          12
+        ],
+        "final": 12,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            2
+          ],
+          [
+            "add",
+            7,
+            4
+          ]
+        ],
+        "expected_final": 12,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          3,
+          "add",
+          0
+        ],
+        "prompt": "Sum 4 3 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            3
+          ],
+          [
+            "add",
+            8,
+            0
+          ]
+        ],
+        "observations": [
+          8,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            3
+          ],
+          [
+            "add",
+            8,
+            0
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          4,
+          "add",
+          1
+        ],
+        "prompt": "Sum 4 4 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            4
+          ],
+          [
+            "add",
+            9,
+            1
+          ]
+        ],
+        "observations": [
+          9,
+          11
+        ],
+        "final": 11,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            4
+          ],
+          [
+            "add",
+            9,
+            1
+          ]
+        ],
+        "expected_final": 11,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          0,
+          "max",
+          0
+        ],
+        "prompt": "Sum 0 0 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            0
+          ],
+          [
+            "max",
+            1,
+            0
+          ]
+        ],
+        "observations": [
+          1,
+          2
+        ],
+        "final": 2,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            0
+          ],
+          [
+            "max",
+            1,
+            0
+          ]
+        ],
+        "expected_final": 2,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          1,
+          "max",
+          1
+        ],
+        "prompt": "Sum 0 1 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            1
+          ],
+          [
+            "max",
+            2,
+            1
+          ]
+        ],
+        "observations": [
+          2,
+          3
+        ],
+        "final": 3,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            1
+          ],
+          [
+            "max",
+            2,
+            1
+          ]
+        ],
+        "expected_final": 3,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          2,
+          "max",
+          2
+        ],
+        "prompt": "Sum 0 2 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            2
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            2
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          3,
+          "max",
+          3
+        ],
+        "prompt": "Sum 0 3 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            3
+          ],
+          [
+            "max",
+            4,
+            3
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            3
+          ],
+          [
+            "max",
+            4,
+            3
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          0,
+          4,
+          "max",
+          4
+        ],
+        "prompt": "Sum 0 4 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            0,
+            4
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            0,
+            4
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          0,
+          "max",
+          3
+        ],
+        "prompt": "Sum 1 0 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            0
+          ],
+          [
+            "max",
+            2,
+            3
+          ]
+        ],
+        "observations": [
+          2,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            0
+          ],
+          [
+            "max",
+            2,
+            3
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          1,
+          "max",
+          4
+        ],
+        "prompt": "Sum 1 1 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            1
+          ],
+          [
+            "max",
+            3,
+            4
+          ]
+        ],
+        "observations": [
+          3,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            1
+          ],
+          [
+            "max",
+            3,
+            4
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          2,
+          "max",
+          0
+        ],
+        "prompt": "Sum 1 2 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            2
+          ],
+          [
+            "max",
+            4,
+            0
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            2
+          ],
+          [
+            "max",
+            4,
+            0
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          3,
+          "max",
+          1
+        ],
+        "prompt": "Sum 1 3 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            3
+          ],
+          [
+            "max",
+            5,
+            1
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            3
+          ],
+          [
+            "max",
+            5,
+            1
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          1,
+          4,
+          "max",
+          2
+        ],
+        "prompt": "Sum 1 4 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            1,
+            4
+          ],
+          [
+            "max",
+            6,
+            2
+          ]
+        ],
+        "observations": [
+          6,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            1,
+            4
+          ],
+          [
+            "max",
+            6,
+            2
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          0,
+          "max",
+          1
+        ],
+        "prompt": "Sum 2 0 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            0
+          ],
+          [
+            "max",
+            3,
+            1
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            0
+          ],
+          [
+            "max",
+            3,
+            1
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          1,
+          "max",
+          2
+        ],
+        "prompt": "Sum 2 1 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            1
+          ],
+          [
+            "max",
+            4,
+            2
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            1
+          ],
+          [
+            "max",
+            4,
+            2
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          2,
+          "max",
+          3
+        ],
+        "prompt": "Sum 2 2 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            2
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            2
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          3,
+          "max",
+          4
+        ],
+        "prompt": "Sum 2 3 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            3
+          ],
+          [
+            "max",
+            6,
+            4
+          ]
+        ],
+        "observations": [
+          6,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            3
+          ],
+          [
+            "max",
+            6,
+            4
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          2,
+          4,
+          "max",
+          0
+        ],
+        "prompt": "Sum 2 4 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            2,
+            4
+          ],
+          [
+            "max",
+            7,
+            0
+          ]
+        ],
+        "observations": [
+          7,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            2,
+            4
+          ],
+          [
+            "max",
+            7,
+            0
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          0,
+          "max",
+          4
+        ],
+        "prompt": "Sum 3 0 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            0
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            0
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          1,
+          "max",
+          0
+        ],
+        "prompt": "Sum 3 1 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            1
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            1
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          2,
+          "max",
+          1
+        ],
+        "prompt": "Sum 3 2 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            2
+          ],
+          [
+            "max",
+            6,
+            1
+          ]
+        ],
+        "observations": [
+          6,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            2
+          ],
+          [
+            "max",
+            6,
+            1
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          3,
+          "max",
+          2
+        ],
+        "prompt": "Sum 3 3 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            3
+          ],
+          [
+            "max",
+            7,
+            2
+          ]
+        ],
+        "observations": [
+          7,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            3
+          ],
+          [
+            "max",
+            7,
+            2
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          3,
+          4,
+          "max",
+          3
+        ],
+        "prompt": "Sum 3 4 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            3,
+            4
+          ],
+          [
+            "max",
+            8,
+            3
+          ]
+        ],
+        "observations": [
+          8,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            3,
+            4
+          ],
+          [
+            "max",
+            8,
+            3
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          0,
+          "max",
+          2
+        ],
+        "prompt": "Sum 4 0 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            0
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            0
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          1,
+          "max",
+          3
+        ],
+        "prompt": "Sum 4 1 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            1
+          ],
+          [
+            "max",
+            6,
+            3
+          ]
+        ],
+        "observations": [
+          6,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            1
+          ],
+          [
+            "max",
+            6,
+            3
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          2,
+          "max",
+          4
+        ],
+        "prompt": "Sum 4 2 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            2
+          ],
+          [
+            "max",
+            7,
+            4
+          ]
+        ],
+        "observations": [
+          7,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            2
+          ],
+          [
+            "max",
+            7,
+            4
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          3,
+          "max",
+          0
+        ],
+        "prompt": "Sum 4 3 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            3
+          ],
+          [
+            "max",
+            8,
+            0
+          ]
+        ],
+        "observations": [
+          8,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            3
+          ],
+          [
+            "max",
+            8,
+            0
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "add",
+          4,
+          4,
+          "max",
+          1
+        ],
+        "prompt": "Sum 4 4 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "add",
+            4,
+            4
+          ],
+          [
+            "max",
+            9,
+            1
+          ]
+        ],
+        "observations": [
+          9,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "add",
+            4,
+            4
+          ],
+          [
+            "max",
+            9,
+            1
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          0,
+          "add",
+          0
+        ],
+        "prompt": "Bigger 0 0 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            0
+          ],
+          [
+            "add",
+            1,
+            0
+          ]
+        ],
+        "observations": [
+          1,
+          2
+        ],
+        "final": 2,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            0
+          ],
+          [
+            "add",
+            1,
+            0
+          ]
+        ],
+        "expected_final": 2,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          1,
+          "add",
+          1
+        ],
+        "prompt": "Bigger 0 1 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            1
+          ],
+          [
+            "add",
+            2,
+            1
+          ]
+        ],
+        "observations": [
+          2,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            1
+          ],
+          [
+            "add",
+            2,
+            1
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          2,
+          "add",
+          2
+        ],
+        "prompt": "Bigger 0 2 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            2
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            2
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          3,
+          "add",
+          3
+        ],
+        "prompt": "Bigger 0 3 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            3
+          ],
+          [
+            "add",
+            4,
+            3
+          ]
+        ],
+        "observations": [
+          4,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            3
+          ],
+          [
+            "add",
+            4,
+            3
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          4,
+          "add",
+          4
+        ],
+        "prompt": "Bigger 0 4 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            4
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            4
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          0,
+          "add",
+          3
+        ],
+        "prompt": "Bigger 1 0 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            0
+          ],
+          [
+            "add",
+            2,
+            3
+          ]
+        ],
+        "observations": [
+          2,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            0
+          ],
+          [
+            "add",
+            2,
+            3
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          1,
+          "add",
+          4
+        ],
+        "prompt": "Bigger 1 1 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            1
+          ],
+          [
+            "add",
+            2,
+            4
+          ]
+        ],
+        "observations": [
+          2,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            1
+          ],
+          [
+            "add",
+            2,
+            4
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          2,
+          "add",
+          0
+        ],
+        "prompt": "Bigger 1 2 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            2
+          ],
+          [
+            "add",
+            3,
+            0
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            2
+          ],
+          [
+            "add",
+            3,
+            0
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          3,
+          "add",
+          1
+        ],
+        "prompt": "Bigger 1 3 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            3
+          ],
+          [
+            "add",
+            4,
+            1
+          ]
+        ],
+        "observations": [
+          4,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            3
+          ],
+          [
+            "add",
+            4,
+            1
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          4,
+          "add",
+          2
+        ],
+        "prompt": "Bigger 1 4 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            4
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            4
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          0,
+          "add",
+          1
+        ],
+        "prompt": "Bigger 2 0 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            0
+          ],
+          [
+            "add",
+            3,
+            1
+          ]
+        ],
+        "observations": [
+          3,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            0
+          ],
+          [
+            "add",
+            3,
+            1
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          1,
+          "add",
+          2
+        ],
+        "prompt": "Bigger 2 1 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            1
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            1
+          ],
+          [
+            "add",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          2,
+          "add",
+          3
+        ],
+        "prompt": "Bigger 2 2 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            2
+          ],
+          [
+            "add",
+            3,
+            3
+          ]
+        ],
+        "observations": [
+          3,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            2
+          ],
+          [
+            "add",
+            3,
+            3
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          3,
+          "add",
+          4
+        ],
+        "prompt": "Bigger 2 3 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            3
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            3
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          4,
+          "add",
+          0
+        ],
+        "prompt": "Bigger 2 4 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            4
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            4
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          0,
+          "add",
+          4
+        ],
+        "prompt": "Bigger 3 0 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            0
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            0
+          ],
+          [
+            "add",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          1,
+          "add",
+          0
+        ],
+        "prompt": "Bigger 3 1 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            1
+          ],
+          [
+            "add",
+            4,
+            0
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            1
+          ],
+          [
+            "add",
+            4,
+            0
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          2,
+          "add",
+          1
+        ],
+        "prompt": "Bigger 3 2 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            2
+          ],
+          [
+            "add",
+            4,
+            1
+          ]
+        ],
+        "observations": [
+          4,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            2
+          ],
+          [
+            "add",
+            4,
+            1
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          3,
+          "add",
+          2
+        ],
+        "prompt": "Bigger 3 3 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            3
+          ],
+          [
+            "add",
+            4,
+            2
+          ]
+        ],
+        "observations": [
+          4,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            3
+          ],
+          [
+            "add",
+            4,
+            2
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          4,
+          "add",
+          3
+        ],
+        "prompt": "Bigger 3 4 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            4
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            4
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          0,
+          "add",
+          2
+        ],
+        "prompt": "Bigger 4 0 then sum 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            0
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          8
+        ],
+        "final": 8,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            0
+          ],
+          [
+            "add",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 8,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          1,
+          "add",
+          3
+        ],
+        "prompt": "Bigger 4 1 then sum 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            1
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          9
+        ],
+        "final": 9,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            1
+          ],
+          [
+            "add",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 9,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          2,
+          "add",
+          4
+        ],
+        "prompt": "Bigger 4 2 then sum 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            2
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          10
+        ],
+        "final": 10,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            2
+          ],
+          [
+            "add",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 10,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          3,
+          "add",
+          0
+        ],
+        "prompt": "Bigger 4 3 then sum 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            3
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            3
+          ],
+          [
+            "add",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          4,
+          "add",
+          1
+        ],
+        "prompt": "Bigger 4 4 then sum 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            4
+          ],
+          [
+            "add",
+            5,
+            1
+          ]
+        ],
+        "observations": [
+          5,
+          7
+        ],
+        "final": 7,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            4
+          ],
+          [
+            "add",
+            5,
+            1
+          ]
+        ],
+        "expected_final": 7,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          0,
+          "max",
+          0
+        ],
+        "prompt": "Bigger 0 0 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            0
+          ],
+          [
+            "max",
+            1,
+            0
+          ]
+        ],
+        "observations": [
+          1,
+          2
+        ],
+        "final": 2,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            0
+          ],
+          [
+            "max",
+            1,
+            0
+          ]
+        ],
+        "expected_final": 2,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          1,
+          "max",
+          1
+        ],
+        "prompt": "Bigger 0 1 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            1
+          ],
+          [
+            "max",
+            2,
+            1
+          ]
+        ],
+        "observations": [
+          2,
+          3
+        ],
+        "final": 3,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            1
+          ],
+          [
+            "max",
+            2,
+            1
+          ]
+        ],
+        "expected_final": 3,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          2,
+          "max",
+          2
+        ],
+        "prompt": "Bigger 0 2 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            2
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            2
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          3,
+          "max",
+          3
+        ],
+        "prompt": "Bigger 0 3 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            3
+          ],
+          [
+            "max",
+            4,
+            3
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            3
+          ],
+          [
+            "max",
+            4,
+            3
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          0,
+          4,
+          "max",
+          4
+        ],
+        "prompt": "Bigger 0 4 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            0,
+            4
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            0,
+            4
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          0,
+          "max",
+          3
+        ],
+        "prompt": "Bigger 1 0 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            0
+          ],
+          [
+            "max",
+            2,
+            3
+          ]
+        ],
+        "observations": [
+          2,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            0
+          ],
+          [
+            "max",
+            2,
+            3
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          1,
+          "max",
+          4
+        ],
+        "prompt": "Bigger 1 1 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            1
+          ],
+          [
+            "max",
+            2,
+            4
+          ]
+        ],
+        "observations": [
+          2,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            1
+          ],
+          [
+            "max",
+            2,
+            4
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          2,
+          "max",
+          0
+        ],
+        "prompt": "Bigger 1 2 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            2
+          ],
+          [
+            "max",
+            3,
+            0
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            2
+          ],
+          [
+            "max",
+            3,
+            0
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          3,
+          "max",
+          1
+        ],
+        "prompt": "Bigger 1 3 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            3
+          ],
+          [
+            "max",
+            4,
+            1
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            3
+          ],
+          [
+            "max",
+            4,
+            1
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          1,
+          4,
+          "max",
+          2
+        ],
+        "prompt": "Bigger 1 4 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            1,
+            4
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            1,
+            4
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          0,
+          "max",
+          1
+        ],
+        "prompt": "Bigger 2 0 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            0
+          ],
+          [
+            "max",
+            3,
+            1
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            0
+          ],
+          [
+            "max",
+            3,
+            1
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          1,
+          "max",
+          2
+        ],
+        "prompt": "Bigger 2 1 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            1
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            1
+          ],
+          [
+            "max",
+            3,
+            2
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          2,
+          "max",
+          3
+        ],
+        "prompt": "Bigger 2 2 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            2
+          ],
+          [
+            "max",
+            3,
+            3
+          ]
+        ],
+        "observations": [
+          3,
+          4
+        ],
+        "final": 4,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            2
+          ],
+          [
+            "max",
+            3,
+            3
+          ]
+        ],
+        "expected_final": 4,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          3,
+          "max",
+          4
+        ],
+        "prompt": "Bigger 2 3 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            3
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            3
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          2,
+          4,
+          "max",
+          0
+        ],
+        "prompt": "Bigger 2 4 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            2,
+            4
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            2,
+            4
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          0,
+          "max",
+          4
+        ],
+        "prompt": "Bigger 3 0 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            0
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            0
+          ],
+          [
+            "max",
+            4,
+            4
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          1,
+          "max",
+          0
+        ],
+        "prompt": "Bigger 3 1 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            1
+          ],
+          [
+            "max",
+            4,
+            0
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            1
+          ],
+          [
+            "max",
+            4,
+            0
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          2,
+          "max",
+          1
+        ],
+        "prompt": "Bigger 3 2 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            2
+          ],
+          [
+            "max",
+            4,
+            1
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            2
+          ],
+          [
+            "max",
+            4,
+            1
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          3,
+          "max",
+          2
+        ],
+        "prompt": "Bigger 3 3 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            3
+          ],
+          [
+            "max",
+            4,
+            2
+          ]
+        ],
+        "observations": [
+          4,
+          5
+        ],
+        "final": 5,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            3
+          ],
+          [
+            "max",
+            4,
+            2
+          ]
+        ],
+        "expected_final": 5,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          3,
+          4,
+          "max",
+          3
+        ],
+        "prompt": "Bigger 3 4 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            3,
+            4
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            3,
+            4
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          0,
+          "max",
+          2
+        ],
+        "prompt": "Bigger 4 0 then bigger 2.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            0
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            0
+          ],
+          [
+            "max",
+            5,
+            2
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          1,
+          "max",
+          3
+        ],
+        "prompt": "Bigger 4 1 then bigger 3.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            1
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            1
+          ],
+          [
+            "max",
+            5,
+            3
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          2,
+          "max",
+          4
+        ],
+        "prompt": "Bigger 4 2 then bigger 4.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            2
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            2
+          ],
+          [
+            "max",
+            5,
+            4
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          3,
+          "max",
+          0
+        ],
+        "prompt": "Bigger 4 3 then bigger 0.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            3
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            3
+          ],
+          [
+            "max",
+            5,
+            0
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      },
+      {
+        "task": [
+          "two",
+          "max",
+          4,
+          4,
+          "max",
+          1
+        ],
+        "prompt": "Bigger 4 4 then bigger 1.",
+        "status": "DONE",
+        "calls": [
+          [
+            "max",
+            4,
+            4
+          ],
+          [
+            "max",
+            5,
+            1
+          ]
+        ],
+        "observations": [
+          5,
+          6
+        ],
+        "final": 6,
+        "expected_calls": [
+          [
+            "max",
+            4,
+            4
+          ],
+          [
+            "max",
+            5,
+            1
+          ]
+        ],
+        "expected_final": 6,
+        "success": true
+      }
+    ]
+  },
+  "demo": [
+    {
+      "task": [
+        "direct",
+        "Say",
+        0
+      ],
+      "prompt": "Say 0.",
+      "status": "DONE",
+      "calls": [],
+      "observations": [],
+      "final": 0,
+      "expected_calls": [],
+      "expected_final": 0,
+      "success": true
+    },
+    {
+      "task": [
+        "one",
+        "add",
+        0,
+        0
+      ],
+      "prompt": "Sum 0 0.",
+      "status": "DONE",
+      "calls": [
+        [
+          "add",
+          0,
+          0
+        ]
+      ],
+      "observations": [
+        0
+      ],
+      "final": 0,
+      "expected_calls": [
+        [
+          "add",
+          0,
+          0
+        ]
+      ],
+      "expected_final": 0,
+      "success": true
+    },
+    {
+      "task": [
+        "two",
+        "add",
+        2,
+        0,
+        "add",
+        1
+      ],
+      "prompt": "Sum 2 0 then sum 1.",
+      "status": "DONE",
+      "calls": [
+        [
+          "add",
+          2,
+          0
+        ],
+        [
+          "add",
+          2,
+          1
+        ]
+      ],
+      "observations": [
+        2,
+        3
+      ],
+      "final": 3,
+      "expected_calls": [
+        [
+          "add",
+          2,
+          0
+        ],
+        [
+          "add",
+          2,
+          1
+        ]
+      ],
+      "expected_final": 3,
+      "success": true
+    }
+  ],
+  "runtime_checks": {
+    "comparisons": 100,
+    "max_logit_error": 2.0503997802734375e-05,
+    "inactive_checks": 98,
+    "wait_decode_overlap": 1,
+    "events": [
+      [
+        6,
+        0,
+        "final",
+        0
+      ],
+      [
+        7,
+        1,
+        "call",
+        "add 0 0",
+        0
+      ],
+      [
+        7,
+        2,
+        "call",
+        "add 2 0",
+        2
+      ],
+      [
+        10,
+        1,
+        "resume",
+        0
+      ],
+      [
+        11,
+        2,
+        "resume",
+        2
+      ],
+      [
+        16,
+        1,
+        "final",
+        0
+      ],
+      [
+        18,
+        2,
+        "call",
+        "add 2 1",
+        3
+      ],
+      [
+        22,
+        2,
+        "resume",
+        3
+      ],
+      [
+        28,
+        2,
+        "final",
+        3
+      ]
+    ]
+  },
+  "limitations": [
+    "Fixed synthetic templates and local arithmetic only.",
+    "Held-out verb-number combinations and operand tuples, not OOD language.",
+    "Artificial observation overrides included in training; no grammar mask; allowlist and call budget.",
+    "Fixed one prefix; no branch reuse or real async I/O."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "checkpoint_sha256": "62486a107d9bf1fd850c2df40b8b83f36072137322fb009c84735331eb0baf45",
+  "replay": {
+    "direct": {
+      "n": 10,
+      "success": 10,
+      "identical_rows": true
+    },
+    "one": {
+      "n": 40,
+      "success": 40,
+      "identical_rows": true
+    },
+    "two": {
+      "n": 100,
+      "success": 100,
+      "identical_rows": true
+    },
+    "intervention": {
+      "n": 100,
+      "success": 100,
+      "identical_rows": true
+    }
+  },
+  "checks": {
+    "comparisons": 100,
+    "max_logit_error": 2.0503997802734375e-05,
+    "inactive_checks": 98,
+    "wait_decode_overlap": 1,
+    "events": [
+      [
+        6,
+        0,
+        "final",
+        0
+      ],
+      [
+        7,
+        1,
+        "call",
+        "add 0 0",
+        0
+      ],
+      [
+        7,
+        2,
+        "call",
+        "add 2 0",
+        2
+      ],
+      [
+        10,
+        1,
+        "resume",
+        0
+      ],
+      [
+        11,
+        2,
+        "resume",
+        2
+      ],
+      [
+        16,
+        1,
+        "final",
+        0
+      ],
+      [
+        18,
+        2,
+        "call",
+        "add 2 1",
+        3
+      ],
+      [
+        22,
+        2,
+        "resume",
+        3
+      ],
+      [
+        28,
+        2,
+        "final",
+        3
+      ]
+    ]
+  },
+  "notes": "Final no-copy prefix arena; original SFT evaluation ran packed-prefix arena. Equality of all saved rows, not bitwise equality of logits."
+}

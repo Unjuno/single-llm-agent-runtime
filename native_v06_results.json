@@ -1,0 +1,1174 @@
+{
+  "checkpoint_sha256": "9d8c7790b20d08e24aa59389987bae03b5578dddeaea6fc8ef6bd57b0cd265ae",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "threads": 1,
+  "dtype": "FP32",
+  "blas": "torch-mkl LP64 sgemm_ exported by this build; system CBLAS is a portability fallback",
+  "clock": "not fixed or measured",
+  "trials": 3,
+  "equivalence": {
+    "boundary": {
+      "tasks": 1080,
+      "identical": 1080,
+      "exact_oracle": 1080,
+      "metrics": {
+        "admitted": 1080,
+        "peak_slots": 64,
+        "scheduler_iterations": 138,
+        "attempts": 1080,
+        "released": 1080,
+        "requests": 2160,
+        "forward_batches": 364,
+        "forward_tokens": 11920,
+        "head_logits": 29330,
+        "forced_eos": 1090,
+        "unused_last_token": 1090,
+        "computed_frames": 1090,
+        "coalesced": 13,
+        "cache_hits": 1057,
+        "ticks": 140,
+        "cache_entries": 1090,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "35a08ce572f82bea535fc94deec933901882fb938370ed5349cd4b87599fe899"
+    },
+    "long32": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 142,
+        "attempts": 2048,
+        "released": 64,
+        "requests": 2112,
+        "coalesced": 24,
+        "forward_batches": 226,
+        "forward_tokens": 14105,
+        "head_logits": 39131,
+        "forced_eos": 1453,
+        "unused_last_token": 1453,
+        "computed_frames": 1453,
+        "cache_hits": 635,
+        "ticks": 164,
+        "cache_entries": 1453,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "85e3673061b9778e9b7685e796787dab358e2af6043b94bbd0be5342e01ec8aa"
+    },
+    "long128": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 558,
+        "attempts": 8192,
+        "released": 64,
+        "requests": 8256,
+        "coalesced": 18,
+        "forward_batches": 896,
+        "forward_tokens": 46881,
+        "head_logits": 120995,
+        "forced_eos": 4485,
+        "unused_last_token": 4485,
+        "computed_frames": 4485,
+        "cache_hits": 3753,
+        "evictions": 389,
+        "ticks": 644,
+        "cache_entries": 4096,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "575331e771e0908eb73f30daacf6d0fe60304d43b5faafa438e61f376d8cd0e5"
+    },
+    "long256": {
+      "tasks": 32,
+      "identical": 32,
+      "exact_oracle": 32,
+      "metrics": {
+        "admitted": 32,
+        "peak_slots": 32,
+        "scheduler_iterations": 1112,
+        "attempts": 8192,
+        "released": 32,
+        "requests": 8224,
+        "forward_batches": 1794,
+        "forward_tokens": 46741,
+        "head_logits": 120654,
+        "forced_eos": 4472,
+        "unused_last_token": 4472,
+        "computed_frames": 4472,
+        "cache_hits": 3742,
+        "coalesced": 10,
+        "evictions": 376,
+        "ticks": 1284,
+        "cache_entries": 4096,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "4d53acc42d0173cc54bb66e01b0a0d889016bbc56abe2ab25e5ccb809a89b95a"
+    },
+    "retry_once": {
+      "tasks": 128,
+      "identical": 128,
+      "exact_oracle": 128,
+      "metrics": {
+        "admitted": 128,
+        "peak_slots": 64,
+        "scheduler_iterations": 86,
+        "attempts": 735,
+        "released": 128,
+        "requests": 863,
+        "forward_batches": 213,
+        "forward_tokens": 5130,
+        "head_logits": 15308,
+        "forced_eos": 610,
+        "unused_last_token": 610,
+        "computed_frames": 610,
+        "cache_hits": 251,
+        "coalesced": 2,
+        "ticks": 90,
+        "cache_entries": 610,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "b228a7e3070b7f641e8d396e11a743ce528442f072e9a9361607c54a4fdc3d12"
+    },
+    "retry_twice": {
+      "tasks": 128,
+      "identical": 128,
+      "exact_oracle": 128,
+      "metrics": {
+        "admitted": 128,
+        "peak_slots": 64,
+        "scheduler_iterations": 89,
+        "attempts": 882,
+        "released": 128,
+        "requests": 1010,
+        "coalesced": 4,
+        "forward_batches": 211,
+        "forward_tokens": 5339,
+        "head_logits": 15892,
+        "forced_eos": 629,
+        "unused_last_token": 629,
+        "computed_frames": 629,
+        "cache_hits": 377,
+        "ticks": 93,
+        "cache_entries": 629,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "c79fe8fb501f5326757c765d49282a603bcd6c8152f74e36da6ffd35717ce886"
+    },
+    "permanent": {
+      "tasks": 128,
+      "identical": 128,
+      "exact_oracle": 128,
+      "metrics": {
+        "admitted": 128,
+        "peak_slots": 64,
+        "scheduler_iterations": 56,
+        "attempts": 400,
+        "released": 128,
+        "requests": 528,
+        "coalesced": 5,
+        "forward_batches": 134,
+        "forward_tokens": 3636,
+        "head_logits": 10712,
+        "forced_eos": 434,
+        "unused_last_token": 434,
+        "computed_frames": 434,
+        "cache_hits": 89,
+        "ticks": 61,
+        "cache_entries": 434,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "cafef575242f7b74871ddc23414cf531ddeeb7fe13026980c41054828b36fedd"
+    },
+    "budget": {
+      "tasks": 64,
+      "identical": 64,
+      "exact_oracle": 64,
+      "metrics": {
+        "admitted": 64,
+        "peak_slots": 64,
+        "scheduler_iterations": 46,
+        "attempts": 334,
+        "released": 64,
+        "requests": 398,
+        "coalesced": 4,
+        "forward_batches": 54,
+        "forward_tokens": 2082,
+        "head_logits": 6061,
+        "forced_eos": 258,
+        "unused_last_token": 258,
+        "computed_frames": 258,
+        "cache_hits": 136,
+        "ticks": 49,
+        "cache_entries": 258,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "5209729f9939c81a35f34417cd5949547f6ffb9d5be9589761cccd18348c92f6"
+    },
+    "counterfactual": {
+      "tasks": 128,
+      "identical": 128,
+      "exact_oracle": 128,
+      "metrics": {
+        "admitted": 128,
+        "peak_slots": 64,
+        "scheduler_iterations": 81,
+        "attempts": 699,
+        "released": 128,
+        "requests": 827,
+        "coalesced": 8,
+        "forward_batches": 198,
+        "forward_tokens": 5352,
+        "head_logits": 15830,
+        "forced_eos": 590,
+        "unused_last_token": 590,
+        "computed_frames": 590,
+        "cache_hits": 229,
+        "ticks": 84,
+        "cache_entries": 590,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "e60e426041b78d7520e6308ba80df38712bf34d641987cbf365eaf6cc8e1f0f1"
+    },
+    "dynamic512": {
+      "tasks": 512,
+      "identical": 512,
+      "exact_oracle": 512,
+      "metrics": {
+        "admitted": 512,
+        "peak_slots": 64,
+        "scheduler_iterations": 223,
+        "attempts": 2378,
+        "released": 512,
+        "requests": 2890,
+        "forward_batches": 621,
+        "forward_tokens": 15592,
+        "head_logits": 43967,
+        "forced_eos": 1718,
+        "unused_last_token": 1718,
+        "computed_frames": 1718,
+        "cache_hits": 1170,
+        "coalesced": 2,
+        "ticks": 226,
+        "cache_entries": 1718,
+        "reserved_private_bytes": 1310720,
+        "packed_extra_bytes": 620544,
+        "prefix_unchanged": true
+      },
+      "trace_sha256": "6b9c5c3049b5db87e348902318dd1b93d621adf75e7d29a881c63f1fc702517b"
+    }
+  },
+  "benchmarks": {
+    "dynamic128/8": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          1.219746643999997,
+          1.273033729999952,
+          1.2493810959999792
+        ],
+        "torch_cache": [
+          1.1367860660000133,
+          1.1219611519999262,
+          1.0574496919999774
+        ],
+        "native_compact": [
+          0.15541242300002978,
+          0.14959515099997134,
+          0.1639150299999983
+        ],
+        "native_warm": [
+          0.00647835600000235,
+          0.006749109999987013,
+          0.007453742999928181
+        ]
+      },
+      "median_seconds": {
+        "v05": 1.2493810959999792,
+        "torch_cache": 1.1219611519999262,
+        "native_compact": 0.15541242300002978,
+        "native_warm": 0.006749109999987013
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 1.1135689446759574,
+        "native_compact": 8.039132727502356,
+        "native_warm": 185.11790384248934
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 742,
+          "forward_tokens": 6663,
+          "prefill_batches": 336,
+          "padded_frame_tokens": 948,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 299,
+          "released": 128,
+          "peak_slots": 8,
+          "slot_reuses": 120,
+          "reserved_private_bytes": 163840,
+          "max_logit_error": 0.0,
+          "ticks": 410,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 8,
+          "scheduler_iterations": 389,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 818,
+          "forward_tokens": 4416,
+          "padded_tokens": 504,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 173,
+          "coalesced": 1,
+          "ticks": 410,
+          "cache_entries": 512,
+          "reserved_private_bytes": 163840,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 8,
+          "scheduler_iterations": 389,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 818,
+          "forward_tokens": 4416,
+          "head_logits": 12573,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 173,
+          "coalesced": 1,
+          "ticks": 410,
+          "cache_entries": 512,
+          "reserved_private_bytes": 163840,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 8,
+          "scheduler_iterations": 389,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 410,
+          "cache_entries": 512,
+          "reserved_private_bytes": 163840,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "dynamic128/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.517817439000055,
+          0.5503010720000248,
+          0.5378427000000556
+        ],
+        "torch_cache": [
+          0.5086278609999226,
+          0.5394670150000138,
+          0.5035184219999564
+        ],
+        "native_full": [
+          0.13382258599995112,
+          0.122728623999933,
+          0.13692863100004615
+        ],
+        "native_compact": [
+          0.12225135599999248,
+          0.12593722500002968,
+          0.12111251199996786
+        ],
+        "native_no_cache": [
+          0.14934926299997642,
+          0.17868232199998602,
+          0.1452718539999296
+        ],
+        "native_system": [
+          0.7013156289999642,
+          0.7937691820000055,
+          0.7245332510000253
+        ],
+        "native_warm": [
+          0.006627915999956713,
+          0.005580929999950968,
+          0.0056032649999906425
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.5378427000000556,
+        "torch_cache": 0.5086278609999226,
+        "native_full": 0.13382258599995112,
+        "native_compact": 0.12225135599999248,
+        "native_no_cache": 0.14934926299997642,
+        "native_system": 0.7245332510000253,
+        "native_warm": 0.0056032649999906425
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 1.0574385346148734,
+        "native_full": 4.0190726847876945,
+        "native_compact": 4.399482489176551,
+        "native_no_cache": 3.6012410720777415,
+        "native_system": 0.7423299058500171,
+        "native_warm": 95.98737521801196
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 231,
+          "forward_tokens": 6663,
+          "prefill_batches": 106,
+          "padded_frame_tokens": 1766,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 101,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 128,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 292,
+          "forward_tokens": 4416,
+          "padded_tokens": 988,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 172,
+          "coalesced": 2,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_full": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 292,
+          "forward_tokens": 4416,
+          "head_logits": 720896,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 172,
+          "coalesced": 2,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 292,
+          "forward_tokens": 4416,
+          "head_logits": 13087,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 172,
+          "coalesced": 2,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_no_cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 311,
+          "forward_tokens": 5291,
+          "head_logits": 16617,
+          "forced_eos": 686,
+          "unused_last_token": 686,
+          "computed_frames": 686,
+          "ticks": 128,
+          "cache_entries": 0,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_system": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "forward_batches": 292,
+          "forward_tokens": 4416,
+          "head_logits": 13087,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 172,
+          "coalesced": 2,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 116,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 128,
+          "cache_entries": 512,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "dynamic128/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.39189973100008046,
+          0.3766241239999317,
+          0.36005332000002
+        ],
+        "torch_cache": [
+          0.27751533000002837,
+          0.2723208820000309,
+          0.29040811300001224
+        ],
+        "native_compact": [
+          0.1160114850000582,
+          0.11355512600005113,
+          0.10736280899993744
+        ],
+        "native_warm": [
+          0.005318525000006957,
+          0.0050293799999963085,
+          0.004706898000108595
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.3766241239999317,
+        "torch_cache": 0.27751533000002837,
+        "native_compact": 0.11355512600005113,
+        "native_warm": 0.0050293799999963085
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 1.357129078238284,
+        "native_compact": 3.31666334463635,
+        "native_warm": 74.88480170522175
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 92,
+          "forward_tokens": 6663,
+          "prefill_batches": 41,
+          "padded_frame_tokens": 1786,
+          "mask_changes": 0,
+          "attempts": 558,
+          "wait_decode_overlap": 42,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 51,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 48,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "coalesced": 5,
+          "forward_batches": 96,
+          "forward_tokens": 4416,
+          "padded_tokens": 1056,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 169,
+          "ticks": 51,
+          "cache_entries": 512,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 48,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "coalesced": 5,
+          "forward_batches": 96,
+          "forward_tokens": 4416,
+          "head_logits": 13214,
+          "forced_eos": 512,
+          "unused_last_token": 512,
+          "computed_frames": 512,
+          "cache_hits": 169,
+          "ticks": 51,
+          "cache_entries": 512,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 48,
+          "attempts": 558,
+          "released": 128,
+          "requests": 686,
+          "cache_hits": 686,
+          "ticks": 51,
+          "cache_entries": 512,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "repeat32/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          2.8183149629999207,
+          2.9298850090000315,
+          3.113745723000079
+        ],
+        "torch_cache": [
+          0.12264225499995973,
+          0.12248349599997255,
+          0.1751737229999435
+        ],
+        "native_compact": [
+          0.040515617999972164,
+          0.03864487200007716,
+          0.04020890499998586
+        ],
+        "native_warm": [
+          0.020899810999935653,
+          0.021218069999918043,
+          0.020801644000016495
+        ]
+      },
+      "median_seconds": {
+        "v05": 2.9298850090000315,
+        "torch_cache": 0.12264225499995973,
+        "native_compact": 0.04020890499998586,
+        "native_warm": 0.020899810999935653
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 23.88968638093774,
+        "native_compact": 72.86657045251697,
+        "native_warm": 140.1871533196665
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 1202,
+          "forward_tokens": 37632,
+          "prefill_batches": 547,
+          "padded_frame_tokens": 96,
+          "mask_changes": 0,
+          "attempts": 4096,
+          "wait_decode_overlap": 537,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 655,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 633,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 15,
+          "forward_batches": 75,
+          "forward_tokens": 448,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4142,
+          "ticks": 655,
+          "cache_entries": 67,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 633,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 15,
+          "forward_batches": 75,
+          "forward_tokens": 448,
+          "head_logits": 1739,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4142,
+          "ticks": 655,
+          "cache_entries": 67,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 633,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "cache_hits": 4224,
+          "ticks": 655,
+          "cache_entries": 67,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "repeat32/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          1.6617656019999458,
+          1.7282352150000406,
+          1.5425051880000638
+        ],
+        "torch_cache": [
+          0.067519596000011,
+          0.07781668000006903,
+          0.061787040000012894
+        ],
+        "native_compact": [
+          0.03983469900003911,
+          0.034165429000040604,
+          0.035539286000016546
+        ],
+        "native_warm": [
+          0.04135643799997979,
+          0.02193837999993775,
+          0.018378364000000147
+        ]
+      },
+      "median_seconds": {
+        "v05": 1.6617656019999458,
+        "torch_cache": 0.067519596000011,
+        "native_compact": 0.035539286000016546,
+        "native_warm": 0.02193837999993775
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 24.61160463696606,
+        "native_compact": 46.75855339353672,
+        "native_warm": 75.74696044122952
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 241,
+          "forward_tokens": 37632,
+          "prefill_batches": 77,
+          "padded_frame_tokens": 0,
+          "mask_changes": 0,
+          "attempts": 4096,
+          "wait_decode_overlap": 75,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 164,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 142,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 112,
+          "forward_batches": 19,
+          "forward_tokens": 448,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4045,
+          "ticks": 164,
+          "cache_entries": 67,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 142,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "coalesced": 112,
+          "forward_batches": 19,
+          "forward_tokens": 448,
+          "head_logits": 1739,
+          "forced_eos": 67,
+          "unused_last_token": 67,
+          "computed_frames": 67,
+          "cache_hits": 4045,
+          "ticks": 164,
+          "cache_entries": 67,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 142,
+          "attempts": 4096,
+          "released": 128,
+          "requests": 4224,
+          "cache_hits": 4224,
+          "ticks": 164,
+          "cache_entries": 67,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "distinct1/32": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.16289810200009924,
+          0.18141565500002343,
+          0.24615158299991435
+        ],
+        "torch_cache": [
+          0.12419300199996997,
+          0.13134925099996053,
+          0.1179732639999429
+        ],
+        "native_compact": [
+          0.055265342999973655,
+          0.04700874799993926,
+          0.04313158000002204
+        ],
+        "native_warm": [
+          0.003795149999973546,
+          0.0029825379999692814,
+          0.0030075850000912396
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.18141565500002343,
+        "torch_cache": 0.12419300199996997,
+        "native_compact": 0.04700874799993926,
+        "native_warm": 0.0030075850000912396
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 1.460755856437606,
+        "native_compact": 3.8591892513337696,
+        "native_warm": 60.31937750538054
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 66,
+          "forward_tokens": 2432,
+          "prefill_batches": 30,
+          "padded_frame_tokens": 228,
+          "mask_changes": 0,
+          "attempts": 128,
+          "wait_decode_overlap": 20,
+          "released": 128,
+          "peak_slots": 32,
+          "slot_reuses": 96,
+          "reserved_private_bytes": 655360,
+          "max_logit_error": 0.0,
+          "ticks": 36,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 34,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 56,
+          "forward_tokens": 1448,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 4,
+          "cache_hits": 114,
+          "ticks": 36,
+          "cache_entries": 138,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 34,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 56,
+          "forward_tokens": 1448,
+          "head_logits": 3626,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 4,
+          "cache_hits": 114,
+          "ticks": 36,
+          "cache_entries": 138,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 32,
+          "scheduler_iterations": 34,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "cache_hits": 256,
+          "ticks": 36,
+          "cache_entries": 138,
+          "reserved_private_bytes": 655360,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    },
+    "distinct1/128": {
+      "tasks": 128,
+      "samples_seconds": {
+        "v05": [
+          0.08939960999998675,
+          0.08921886699999959,
+          0.09900998900002378
+        ],
+        "torch_cache": [
+          0.04717389299992192,
+          0.045356566999998904,
+          0.052883783000083895
+        ],
+        "native_compact": [
+          0.03783520000001772,
+          0.0359803799999554,
+          0.036631900000088535
+        ],
+        "native_warm": [
+          0.002486922000002778,
+          0.0026987399999143236,
+          0.0026927220000061425
+        ]
+      },
+      "median_seconds": {
+        "v05": 0.08939960999998675,
+        "torch_cache": 0.04717389299992192,
+        "native_compact": 0.036631900000088535,
+        "native_warm": 0.0026927220000061425
+      },
+      "speedup": {
+        "v05": 1.0,
+        "torch_cache": 1.8951077452974832,
+        "native_compact": 2.4404852055113353,
+        "native_warm": 33.200460351934886
+      },
+      "metrics": {
+        "v05": {
+          "admitted": 128,
+          "forward_batches": 13,
+          "forward_tokens": 2432,
+          "prefill_batches": 4,
+          "padded_frame_tokens": 0,
+          "mask_changes": 0,
+          "attempts": 128,
+          "wait_decode_overlap": 2,
+          "released": 128,
+          "peak_slots": 128,
+          "slot_reuses": 0,
+          "reserved_private_bytes": 2621440,
+          "max_logit_error": 0.0,
+          "ticks": 9,
+          "prefix_unchanged": true
+        },
+        "torch_cache": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 7,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 5,
+          "forward_tokens": 1448,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 32,
+          "cache_hits": 86,
+          "ticks": 9,
+          "cache_entries": 138,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_compact": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 7,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "forward_batches": 5,
+          "forward_tokens": 1448,
+          "head_logits": 3626,
+          "forced_eos": 138,
+          "unused_last_token": 138,
+          "computed_frames": 138,
+          "coalesced": 32,
+          "cache_hits": 86,
+          "ticks": 9,
+          "cache_entries": 138,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        },
+        "native_warm": {
+          "admitted": 128,
+          "peak_slots": 128,
+          "scheduler_iterations": 7,
+          "attempts": 128,
+          "released": 128,
+          "requests": 256,
+          "cache_hits": 256,
+          "ticks": 9,
+          "cache_entries": 138,
+          "reserved_private_bytes": 2621440,
+          "packed_extra_bytes": 620544,
+          "prefix_unchanged": true
+        }
+      },
+      "all_traces_identical": true
+    }
+  },
+  "quick": false,
+  "note": "Cold timing includes decoder initialization and hash checks, warm excludes construction. Model load, compile and scoring excluded. Synthetic tool waits, no GPU.",
+  "frame_checks": {
+    "n": 2322,
+    "native_equals_unpacked_torch": 2322,
+    "exhaustive_normal": 610,
+    "exhaustive_error": 1200,
+    "sampled_conditional": 512,
+    "head_logits": 33346
+  },
+  "numeric": {
+    "random_frames": 128,
+    "max_abs_logits": 4.38690185546875e-05,
+    "max_abs_KV": 4.088878631591797e-05
+  },
+  "complete": true
+}

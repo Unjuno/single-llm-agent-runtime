@@ -1,0 +1,30 @@
+{
+  "source_sha256": {
+    "agent_lab.py": "ca6770bcba0b11e7ed29a8084dbd30493aa4470af16d51133f5e726f9381ae84",
+    "runtime_v05.py": "9e1efa678f455732f0ec1bad20264bd113defab57ed0a1b69ed3629e863ee329",
+    "runtime_v06.py": "d1e88ecb147f0c52451186b35c961e1dcd577e958c71233ea80378c803aca4f4",
+    "native_v06.cpp": "706b4eda5864e22e7aef59a4a4f5b1782fb6ca0a913309877b77abc23a2c1ada",
+    "native_v06.py": "c88d9829a818e4ed8bd97d767cce983e3d6bd224946e07a7201570956f7d25bb",
+    "native_v07.cpp": "6dbbf9df86da4e41fabe1b3270efebc1636b0ae1f6d8459aeec9aa5de2fef65e",
+    "native_v07.py": "3fb2ecb45f5c31ba6590879fb5d1f1ab8167efb986d6fe9d4c685aa64f82db27",
+    "build_native.sh": "f1165120286b1cd9e6cd498112d4d03adeceed860a72af2ed65bb26a201333d4",
+    "build_native_v07.sh": "b792c125fe903c9512de8a4504cf9c46b2f37017bd89b0be6abb0d71a6eebb70",
+    "tune_n.py": "d6d2a5da1c8063209224e09e406e22a5820184d2eacc5956ddf4e8050597c038",
+    "verify_v07.py": "09fc0dd341c1ec292556d2881f448c0e0743c9bca63d408abc93eb19ea8224a5",
+    "benchmark_v07.py": "0bbcd9d611be28da31197e5154bd4a946c5dafff807960f6893978473c1f66a6",
+    "test_v05.py": "96692c1440704f7813d32275fe4fce1151c0c3561876b420a4d285ac0d0ade26",
+    "test_v06.py": "6c3bd01b5eecfbd609b54938edb1dd042f58631e5deb38fda40b1c6ae4bd2473",
+    "test_v07.py": "6980e20ff6b50acd8dbad8b05cad050f4e9c5415ec4d781844fce5e78ce7b6b8"
+  },
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "flags": "-std=c++17 -O3 -fPIC -shared -fopenmp-simd -march=native",
+  "system_blas_build": true,
+  "system_link_argument": "-l:libblas.so.3",
+  "cblas_header_source": "https://www.netlib.org/blas/cblas.h",
+  "cblas_header_sha256": "ab5b089ce637aac18eb125480c9d31bb37c79ab7eea382fdc6dd238eed9104a6",
+  "native_binaries_sha256": {
+    "libnative_v06.so": "95612f6d53e6c54476f9d39c1d5cc4bc7eea49f3662274673db660bae13e4e75",
+    "libnative_v07.so": "d344030319b2a74ef50caeba2d331f8d4220f5c4bfa5bf7ddf5ed56419f56c71"
+  },
+  "note": "Binaries are locally compiled and ignored by Git. Both timed backends use the explicitly requested PyTorch MKL LP64 function pointer; linked system CBLAS is a supported fallback, not the measured fast path."
+}

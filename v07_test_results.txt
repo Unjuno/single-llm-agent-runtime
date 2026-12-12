@@ -1,0 +1,20 @@
+test_call_budget (test_v05.RuntimeTests.test_call_budget) ... ok
+test_grammar (test_v05.RuntimeTests.test_grammar) ... ok
+test_retry_limits (test_v05.RuntimeTests.test_retry_limits) ... ok
+test_scheduler_budget (test_v05.RuntimeTests.test_scheduler_budget) ... ok
+test_stale_slot_rejection (test_v05.RuntimeTests.test_stale_slot_rejection) ... ok
+test_budget_and_faults (test_v06.RuntimeV06Tests.test_budget_and_faults) ... ok
+test_cache_lru_and_coalescing (test_v06.RuntimeV06Tests.test_cache_lru_and_coalescing) ... ok
+test_microbatch_and_agent_isolation (test_v06.RuntimeV06Tests.test_microbatch_and_agent_isolation) ... ok
+test_model_change_rejected (test_v06.RuntimeV06Tests.test_model_change_rejected) ... ok
+test_prefix_change_rejected (test_v06.RuntimeV06Tests.test_prefix_change_rejected) ... ok
+test_bad_sha_rejected_with_python_optimization (test_v07.CheckpointVerificationTests.test_bad_sha_rejected_with_python_optimization) ... ok
+test_exact_cache_coalescing_and_eviction (test_v07.NativeV07Tests.test_exact_cache_coalescing_and_eviction) ... ok
+test_source_mutation_rejects_cached_run (test_v07.NativeV07Tests.test_source_mutation_rejects_cached_run) ... ok
+test_tick_call_and_retry_boundaries (test_v07.NativeV07Tests.test_tick_call_and_retry_boundaries) ... ok
+test_workspace_reuse_and_closed_lifecycle (test_v07.NativeV07Tests.test_workspace_reuse_and_closed_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.082s
+
+OK

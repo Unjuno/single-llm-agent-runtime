@@ -1,0 +1,282 @@
+{
+  "status": "PASS",
+  "model": "karpathy/tinyllamas/stories260K",
+  "parameters": 260032,
+  "model_sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696",
+  "tokenizer_sha256": "dfff07d929db979913f166ec94a6f5ecad4c70cfed8eb5c9cbe7e464455e46f5",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "sentencepiece": "0.2.1",
+    "device": "CPU",
+    "dtype": "float32",
+    "threads": 1
+  },
+  "checks": {
+    "logit_vector_comparisons": 104,
+    "max_abs_logit_difference": 1.9073486328125e-05,
+    "max_abs_probability_difference": 1.5497207641601562e-06,
+    "greedy_token_agreements": 24,
+    "inactive_branch_checks": 82,
+    "mixed_length_batches": 9,
+    "shared_prefix_unchanged": true,
+    "all_agents_finished": true,
+    "atol": 0.0001,
+    "rtol": 1e-05
+  },
+  "prefix": {
+    "text": "Once upon a time, there was a little",
+    "tokens": 10,
+    "persistent_kv_bytes": 12800
+  },
+  "agents": [
+    {
+      "name": "A",
+      "prompt": "girl named Lily.",
+      "status": "DONE",
+      "generated_tokens": 8,
+      "generated_tokens_only_text": "She lo One day, Lily was very",
+      "full_branch_text": "Once upon a time, there was a little girl named Lily. She lo The answer was 5. One day, The answer was 12. Lily was very",
+      "suffix_tokens": 35,
+      "private_kv_bytes": 44800,
+      "observations": [
+        "The answer was 5.",
+        "The answer was 12."
+      ]
+    },
+    {
+      "name": "B",
+      "prompt": "dog named Max.",
+      "status": "DONE",
+      "generated_tokens": 8,
+      "generated_tokens_only_text": "Max lo He liked to",
+      "full_branch_text": "Once upon a time, there was a little dog named Max. Max lo The answer was 11. He liked to",
+      "suffix_tokens": 26,
+      "private_kv_bytes": 33280,
+      "observations": [
+        "The answer was 11."
+      ]
+    },
+    {
+      "name": "C",
+      "prompt": "boy who liked to play.",
+      "status": "DONE",
+      "generated_tokens": 8,
+      "generated_tokens_only_text": "He had a big box of",
+      "full_branch_text": "Once upon a time, there was a little boy who liked to play. He had a big box of",
+      "suffix_tokens": 19,
+      "private_kv_bytes": 24320,
+      "observations": []
+    }
+  ],
+  "events": [
+    {
+      "tick": 0,
+      "agents": [
+        "A",
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        338,
+        392,
+        346
+      ]
+    },
+    {
+      "tick": 1,
+      "agents": [
+        "A",
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        401,
+        412,
+        381
+      ]
+    },
+    {
+      "tick": 1,
+      "agent": "A",
+      "event": "WAIT_TOOL",
+      "due": 4,
+      "tool": "sum",
+      "operands": [
+        2,
+        3
+      ]
+    },
+    {
+      "tick": 2,
+      "agents": [
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        444,
+        261
+      ]
+    },
+    {
+      "tick": 3,
+      "agents": [
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        401,
+        370
+      ]
+    },
+    {
+      "tick": 3,
+      "agent": "B",
+      "event": "WAIT_TOOL",
+      "due": 5,
+      "tool": "sum",
+      "operands": [
+        7,
+        4
+      ]
+    },
+    {
+      "tick": 4,
+      "agent": "A",
+      "event": "RESUME",
+      "observation": "The answer was 5."
+    },
+    {
+      "tick": 4,
+      "agents": [
+        "A",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        385,
+        268
+      ]
+    },
+    {
+      "tick": 5,
+      "agent": "B",
+      "event": "RESUME",
+      "observation": "The answer was 11."
+    },
+    {
+      "tick": 5,
+      "agents": [
+        "A",
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        328,
+        346,
+        414
+      ]
+    },
+    {
+      "tick": 6,
+      "agents": [
+        "A",
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        432,
+        397,
+        444
+      ]
+    },
+    {
+      "tick": 6,
+      "agent": "A",
+      "event": "WAIT_TOOL",
+      "due": 8,
+      "tool": "sum",
+      "operands": [
+        3,
+        9
+      ]
+    },
+    {
+      "tick": 7,
+      "agents": [
+        "B",
+        "C"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        355,
+        373
+      ]
+    },
+    {
+      "tick": 7,
+      "agent": "C",
+      "event": "DONE"
+    },
+    {
+      "tick": 8,
+      "agent": "A",
+      "event": "RESUME",
+      "observation": "The answer was 12."
+    },
+    {
+      "tick": 8,
+      "agents": [
+        "A",
+        "B"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        317,
+        267
+      ]
+    },
+    {
+      "tick": 8,
+      "agent": "B",
+      "event": "DONE"
+    },
+    {
+      "tick": 9,
+      "agents": [
+        "A"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        286
+      ]
+    },
+    {
+      "tick": 10,
+      "agents": [
+        "A"
+      ],
+      "event": "DECODE",
+      "tokens": [
+        399
+      ]
+    },
+    {
+      "tick": 10,
+      "agent": "A",
+      "event": "DONE"
+    }
+  ],
+  "limitations": [
+    "No autonomous model-driven tool calling; local sum tool calls and simulated wait ticks are scheduled by the test harness (not actual concurrent I/O).",
+    "No model training or performance measurements.",
+    "Greedy fixed-length test suppresses UNK/BOS/EOS.",
+    "Reference uses same parsed weights but independent full causal attention implementation; not cross-validated against upstream llama2.c executable."
+  ]
+}
