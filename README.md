@@ -6,6 +6,10 @@ uses a 260,032-parameter Stories260K checkpoint. Tools are six local digit-arith
 functions. The runtime supplies the plan cursor and explicit error observations;
 this is not a general-purpose autonomous agent.
 
+## v0.8 experimental long-prefix backend
+
+v0.7 remains the default documented runtime. The opt-in [v0.8 backend](shared_prefix_v08.py) packs shared-prefix K/V by KV head and evaluates multiple independent queries with GEMM. No retraining or changes to the agent scheduler. In paired CPU tests with output caching disabled, the primary 384-token / batch-32 prefill workload achieved 2.74x median speedup. All 2,328 historical traces remained exact; short-prefix batch-1 decode did not improve. See [methodology and results](V08_RESULTS.md), [timing samples](v08_prefix_timings.csv), and [benchmark source](benchmark_prefix_v08.py).
+
 ## What changed
 
 - **Persistent native scratch:** a 64-byte-aligned workspace replaces repeated
